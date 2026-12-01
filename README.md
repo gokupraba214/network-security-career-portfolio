@@ -1,8 +1,6 @@
 # Network Security Career Portfolio
 
-An individual e-portfolio for **CSA30203 – Special Topics in Computer Network Security**.
-
-This repository contains the portfolio content, assignment mapping, research references, design guidance and implementation requirements. The website itself should be implemented only after reviewing these planning documents.
+An implemented individual portfolio for **CSA30203 – Special Topics in Computer Network Security**. The site presents a career direction from Cloud Engineer toward DevOps Engineering and maps its content to all eight assignment components.
 
 ## Portfolio owner
 
@@ -18,29 +16,50 @@ Universiti Sultan Zainal Abidin (UniSZA)
 - **Initial target:** Cloud Engineer, focused on cloud infrastructure.
 - **Long-term direction:** DevOps Engineer, focused on automation, CI/CD, deployment and Infrastructure as Code.
 
-## Assignment components
+## Assignment sections
 
-1. Academic background, interests and career direction
-2. Career exploration (at least three security-related computing career pathways)
-3. Selected career and its relevance to network security
-4. Future prospects and emerging developments
-5. Transferable skills and competency gaps
-6. Personal career development plan
-7. Personal reflection
-8. Supporting evidence and references
+1. Academic background, interests and career direction — About
+2. Career exploration — Career Paths
+3. Selected career and its relevance to network security — Network Security
+4. Future prospects and emerging developments — Future Prospects
+5. Transferable skills and competency gaps — Skills
+6. Personal career development plan — Development Plan
+7. Personal reflection — Reflection
+8. Supporting evidence and references — Evidence & References
 
-## Planning documents
+All eight sections are implemented and accessible from the site navigation. Career-role detail disclosures and the full APA 7 bibliography are expandable. The development plan and reflection reflect the confirmed priority of Cloud Infrastructure Architecture and the owner's first committed action.
 
-- `PROJECT_BRIEF.md` — assignment requirements, scope and coding-agent handoff
-- `CONTENT.md` — owner-specific draft content
-- `DESIGN_GUIDELINES.md` — visual direction and accessibility
-- `TECHNICAL_REQUIREMENTS.md` — proposed implementation architecture and checks
-- `REFERENCES.md` — research sources and citation plan
+## Confirmed reflection focus
 
-## Status
+- **Primary competency gap:** Cloud Infrastructure Architecture.
+- **First committed action:** “Complete an AWS VPC networking and security lab after my major academic commitments, then document the architecture and configurations.”
 
-Planning stage. The portfolio website has not yet been implemented. Course progress and project status must be shown accurately as ongoing where applicable.
+## Project structure
 
-## Privacy
+- `app/` — Next.js application and site styling
+- `components/sections/` — portfolio sections and navigation
+- `content/` — section content, evidence, job-market snapshots and bibliography data
+- `public/evidence/` — supplied project/training evidence and separate redacted image copies
+- `PROJECT_BRIEF.md`, `CONTENT.md`, `DESIGN_GUIDELINES.md`, `TECHNICAL_REQUIREMENTS.md` — project and assignment planning
+- `REFERENCES.md` — deduplicated APA 7 bibliography and owner-supplied links
 
-Before publishing evidence, remove employee identifiers, private contact details, customer data, confidential workplace information, access tokens, credentials and proprietary Micron material. Do not publish workplace screenshots without permission.
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Quality scripts:
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+## Evidence and publication review
+
+Separate redacted copies are used for the AWS progress image, backend test screenshot and Docker screenshot; the original assets are preserved. The six original course-certificate PDFs include the owner's name and unique Coursera verification URLs. The owner should review and approve their public exposure before publishing the site. Job-market listings are time-sensitive and should be rechecked before final publication.
+
+Animation polish and deployment have not been started.

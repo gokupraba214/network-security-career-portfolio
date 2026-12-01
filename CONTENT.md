@@ -1,6 +1,12 @@
-# Portfolio Content Draft
+# Portfolio Content and Implementation Status
 
-> Owner-specific content drafted from details the owner supplied. Reconfirm current learning progress, semester status and project status before final publication.
+> Owner-specific content based on details supplied by the portfolio owner. This document now records the implemented site and the confirmed reflection priority. Recheck time-sensitive course and job-listing status before final publication.
+
+## Implementation status
+
+All eight assignment components are implemented in the Next.js portfolio and linked from the navigation. Career Paths, Network Security, Future Prospects, Skills, Development Plan, Personal Reflection, and Evidence & References are complete; evidence includes a consolidated APA 7 bibliography and two dated Malaysia job-market snapshots. The site has not been deployed, and animation polish remains deferred.
+
+The website uses separate redacted copies for the AWS progress screenshot, backend test screenshot and Docker screenshot; original files remain unchanged. The six course-certificate PDFs include the owner's name and unique Coursera verification URLs and require the owner's publication review.
 
 ## 1. Hero / About
 
@@ -30,22 +36,21 @@ Interests:
 
 ## 3. Career Exploration
 
-Research and compare at least three pathways:
+The implemented section presents three compact cards with role details available through expandable disclosures:
 
-### Cloud Engineer
-Typical focus areas to verify with references: provision, configure, manage and monitor cloud compute, storage, virtual networks, identity, security and governance; troubleshoot workloads and support reliability. This is the selected initial career direction because it connects the owner's AWS learning and prior IT operations experience.
+- **Cloud Engineer — Initial career goal:** provisions, configures, monitors and troubleshoots cloud resources; its security responsibilities include segmentation, secure configuration, patching, encryption, logging and incident telemetry.
+- **DevOps Engineer — Long-term career goal:** automates build, test and deployment workflows; its security responsibilities include protecting pipeline identities, credentials, source code and artifacts and integrating security checks.
+- **Cloud Security Engineer — Related alternative:** reviews cloud architecture and improves identity, network, data and workload controls, detection and incident readiness.
 
-### DevOps Engineer
-Typical focus areas to verify with references: collaboration across development and operations, source control, CI, testing, delivery, automation, infrastructure, security, compliance, monitoring and feedback. This is the longer-term direction, not a claim of current professional DevOps experience.
+Each pathway also includes technical and professional skills, qualifications/certification examples, possible industries and a non-guaranteed career progression. Employer requirements vary. Sources are linked from the relevant role cards and included in the website bibliography.
 
-### Cloud Security Engineer
-Typical focus areas to verify with references: cloud security architecture, IAM and least privilege, network protection, data protection, detection, security operations and incident response. Present as a related pathway that combines cloud and cybersecurity interests.
-
-For each pathway include: role purpose, responsibilities, technical and professional skills, qualifications/certifications, possible industries and career progression. Make clear that requirements vary by employer.
+Two Malaysia-based Cloud Engineer advertisements were checked on December 1, 2026 and included as dated supporting evidence. Both are Randstad listings whose end employers are not named. The first is for Kuala Lumpur and closes December 6, 2026; the second is for Johor or Penang and closes January 27, 2027. Verify availability again before publication.
 
 ## 4. Selected Career and Network Security
 
 **Selected career: Cloud Engineer (Cloud Infrastructure)**
+
+The Network Security section labels the selected career as **Selected career: Cloud Engineer.**
 
 I selected Cloud Engineer as my initial career direction because it combines my interest in infrastructure, networking, troubleshooting and cloud platforms. My previous IT support experience introduced me to incident management, monitoring, DNS, DHCP, IP configuration, remote troubleshooting and user-account administration. Through AWS re/Start, I am extending this foundation into cloud services such as EC2, S3, VPC, IAM and CloudWatch.
 
@@ -65,16 +70,16 @@ Include an original conceptual secure cloud network diagram and explain that rea
 
 ## 5. Future Prospects and Emerging Developments
 
-Use current, dated research to discuss:
-- Infrastructure as Code and policy as code
-- Platform engineering and internal developer platforms
-- Cloud-native containers and Kubernetes
-- AI-assisted cloud operations and developer workflows
-- DevSecOps and software supply-chain security
-- Zero Trust architecture and identity-aware access
-- Observability and automated security monitoring
+The implemented visual section has six concise, source-linked cards:
 
-For each trend explain what the evidence says, why it matters to Cloud/DevOps work, and what the owner could learn next. Distinguish survey findings from predictions and avoid unsupported claims about guaranteed job growth.
+- **Infrastructure as Code and automation:** versioned, reusable cloud configuration; relevant next skills include Terraform and reviewed changes.
+- **Platform Engineering:** reusable internal platforms and developer workflows; Cloud Engineers may contribute automation, observability and security guardrails. The cited CNCF/SlashData survey reports that 93% of surveyed developers worked where DevOps standardisation or internal platforms were used.
+- **Cloud-native technologies and Kubernetes:** declarative deployment, scaling and recovery; the cited CNCF survey reports that 82% of container users run Kubernetes in production.
+- **AI-assisted cloud operations:** assistants can support investigations, but engineers must validate recommendations; DORA discusses AI as amplifying existing organisational strengths and weaknesses.
+- **DevSecOps and software supply-chain security:** NIST SP 800-204D addresses integrating supply-chain security measures into CI/CD pipelines.
+- **Zero Trust Security:** access decisions rely on identity, least privilege and per-request checks rather than network location alone; cited CISA and NIST guidance informs the card.
+
+These are research-backed developments and potential skill implications, not guarantees of future job growth. The linked sources are included in the website's APA 7 bibliography.
 
 ## 6. Transferable Skills and Competency Gaps
 
@@ -99,75 +104,69 @@ During my Bluedale internship, I worked with one other developer in a two-person
 ### Professional progression
 At Micron, I officially progressed from T1 to T2 based on performance, experience and project contributions. I consistently achieved assigned KPIs and was approaching T3 progression before resigning. T3 was not attained; no certificate or formal award was issued.
 
-### Competency gaps to assess and phrase constructively
-- Deeper Linux system administration
-- More hands-on cloud network and multi-tier architecture work
-- Infrastructure as Code, such as Terraform or AWS CloudFormation
-- Practical CI/CD pipeline design and maintenance
-- Deeper container operations and orchestration
-- Practical cloud security configuration and validation
-- Cloud resilience, backup and cost optimisation
+### Confirmed competency gaps and future goals
 
-Frame these as areas to strengthen, not proof of inability. Do not assign numeric proficiency scores without a genuine assessment.
+These are areas for future development, not existing proficiencies:
+- Advanced Linux Administration
+- **Cloud Infrastructure Architecture — confirmed highest-priority gap**
+- Cloud Networking
+- Cloud Security
+- CI/CD Implementation
+- Terraform / Infrastructure as Code
+- Kubernetes
+
+The website's visual Skills matrix distinguishes workplace, internship, personal-project and current-training experience. Each gap is paired with a practical activity and expected evidence.
 
 ## 7. Personal Career Development Plan
 
-Keep the plan realistic around current FYP and coursework demands.
+The implemented four-stage plan is paced around FYP and coursework; it sets no invented calendar dates and does not require public-cloud deployment.
 
-**Stage 1 — Current academic period**
-- Continue AWS re/Start.
-- Continue the Google Cybersecurity Professional Certificate.
-- Consolidate Linux, networking, AWS IAM, VPC and monitoring fundamentals.
-- Maintain and document existing project work.
-- Do not make public-cloud deployment an immediate requirement.
+**Stage 1 — Current academic period:** Continue AWS re/Start and the Google Cybersecurity Professional Certificate at a sustainable pace. After each relevant AWS session, record the concept, a command or control, and how to verify it. Keep the API Testing Platform local and in development.
 
-**Stage 2 — After major academic deadlines**
-- Complete remaining certificate coursework if still relevant.
-- Build one small, documented AWS infrastructure lab.
-- Practise network segmentation, least privilege, logging and monitoring.
-- Capture safe, redacted evidence and document lessons learned.
+**Stage 2 — After major academic deadlines:** The first action is the Cloud Infrastructure Architecture priority: complete an AWS VPC networking and security lab, then document the architecture and configurations. Allow 2–3 weeks for the lab and evidence. Follow with three Linux lab tasks, a two-tier VPC exercise with three traffic cases, and a cloud-security lab that verifies an allowed action, a denied action and a log event; extend the proposed 8–12 week block if academic work requires it.
 
-**Stage 3 — Build DevOps capability**
-- Learn Terraform or another IaC tool.
-- Develop a basic CI/CD pipeline for a sample application.
-- Improve Docker/container workflows.
-- Explore deployment, rollback, secrets management and security scanning.
+**Stage 3 — Building DevOps capabilities:** In separate 2–4 week blocks, produce a small version-controlled Terraform configuration with validation and teardown evidence, add one CI-only GitHub Actions check to the API platform, and run a sample service in a local Kubernetes cluster. No cloud deployment is required.
 
-**Stage 4 — Career preparation**
-- Update CV and LinkedIn with evidence-based project descriptions.
-- Prepare examples from Micron IT operations and personal projects.
-- Review entry-level Cloud Engineer and cloud operations job descriptions.
-- Compare certification options for relevance, prerequisites, cost and time before committing.
+**Stage 4 — Career preparation:** Before applying, review five entry-level Cloud Engineer advertisements, map repeated requirements to actual evidence, and prepare three factual interview examples from Micron, Bluedale and the ongoing API project. Use a proposed 2–4 week preparation window; set calendar dates only once the academic schedule is clear.
 
-Add calendar dates only after confirming the academic timetable and FYP workload.
+## 8. Personal Reflection — Confirmed implementation
 
-## 8. Personal Reflection — Draft for owner revision
+### What did I learn about my selected career?
 
-My experience in enterprise IT support helped me understand the importance of stable, secure and reliable IT services. At Micron, I gained experience with incident handling, monitoring, troubleshooting and working according to operational procedures. Progressing from T1 to T2 through performance, experience and project contributions was an important milestone in my professional development.
+I learned that Cloud Engineering is more than creating cloud resources. It involves connecting compute, storage, networks and access controls, then monitoring and troubleshooting those services. That makes it a practical next step from my enterprise IT support background. DevOps is a longer-term direction that builds on this foundation with more automation and software-delivery work.
 
-My studies and personal projects have introduced me to software development, databases, Docker and API testing. At the same time, AWS re/Start and the Google Cybersecurity Professional Certificate are helping me connect my IT operations background with cloud and security concepts.
+### How has my understanding of network security changed?
 
-I recognise that I still need more practical experience in cloud architecture, infrastructure automation and CI/CD. My plan is to build these capabilities progressively while completing my degree. I see Cloud Engineering as a suitable starting point because it combines infrastructure, networking and troubleshooting, while DevOps represents the direction in which I want to grow.
+My Micron experience gave me practical exposure to DNS, DHCP and IP configuration. I now connect those fundamentals to cloud controls: VPCs, subnets and routes shape traffic paths, while security groups and network ACLs filter traffic at different scopes. IAM decides who can take actions; it is not itself a network control. Encryption in transit, logging and incident response complete the operational picture.
 
-**Before publishing:** personalise this reflection with one real challenge, one specific lesson learned and an example of how your approach changed. Do not leave it as generic template text.
+### Which existing skills could help me enter this career?
 
-## 9. Supporting Evidence
+At Micron, almost three years of enterprise IT support developed my experience in incident management, monitoring and troubleshooting, alongside networking fundamentals and Active Directory. I progressed from T1 to T2 and consistently achieved KPIs; I did not attain T3. My Bluedale web-development internship added experience working in a two-person team. I am also continuing AWS re/Start and Google Cybersecurity learning, while my local API Testing and Regression Testing Platform gives me an ongoing place to practise development and Docker-based workflows. These are transferable foundations, not previous cloud-engineering employment.
 
-Potential items, only if available and safe to publish:
-- GitHub profile: https://github.com/gokupraba214
-- Personal project: https://github.com/gokupraba214/Automated-API-Test-Case-Generation-and-Regression-Testing-System
-- LinkedIn profile: https://www.linkedin.com/in/gokulnath-prabaharan-1a95b4171/
-- Redacted project screenshots (repository structure, local Docker Compose services, test output or API docs)
-- AWS re/Start enrolment or lab progress evidence
-- Coursera course progress screenshot, with personal identifiers removed
-- Student-created cloud/network diagram
-- Permitted academic work
+### What is my most important competency gap?
 
-No Micron T2 profile screenshot is available because the owner no longer has access. Do not create fake evidence.
+My most important competency gap is **Cloud Infrastructure Architecture**. I want to strengthen my ability to design cloud environments and explain how networking, security, availability, backup and cost decisions fit together.
+
+### What is the first action I personally commit to taking?
+
+My first committed action is: **“Complete an AWS VPC networking and security lab after my major academic commitments, then document the architecture and configurations.”**
+
+## 9. Supporting Evidence and References
+
+Implemented evidence includes:
+- The supplied profile picture.
+- Three API Testing Platform screenshots; the backend test image has local filesystem paths obscured and the Docker image has its container identifier obscured.
+- The AWS re/Start progress image, with grade information obscured. AWS re/Start remains ongoing training, not a completed certification.
+- Six individual Google Cybersecurity course-completion certificate PDFs. The overall Google Cybersecurity Professional Certificate remains in progress.
+- A conceptual, original AWS VPC diagram.
+- Two genuine Randstad Malaysia Cloud Engineer advertisements checked December 1, 2026, linked to their original pages and marked with location, listed requirements and closing date.
+- A consolidated APA 7 bibliography for sources used in Career Paths, Network Security and Future Prospects.
+
+The original screenshots and certificate PDFs are not overwritten. The six PDFs contain the owner's name and unique Coursera verification URLs; the owner must decide whether to publish those identifiers. No Micron T2 profile screenshot is available because the owner no longer has access. Do not create fake evidence.
 
 ## Last-reported progress labels
 
-- AWS re/Start: **In progress**
-- Google Cybersecurity Professional Certificate: **In progress**; six courses complete, Course 7 approximately 7% (reconfirm)
+- AWS re/Start: **Ongoing**; current reported practice includes EC2, S3, VPC, Linux, SSH, databases, Python, security, networking, IAM and CloudWatch.
+- Google Cybersecurity Professional Certificate: **In progress**; six courses complete, Course 7 approximately 7%; Courses 8 and 9 were last reported as not started. Recheck progress before final publication.
 - API Testing & Regression Platform: **In progress**, local-first and not deployed
 - Degree: **In progress**, Semester 5 last reported
