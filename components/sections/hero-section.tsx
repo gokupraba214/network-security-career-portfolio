@@ -15,7 +15,7 @@ export function HeroSection() {
             Building a foundation in cloud infrastructure, networking and
             secure operations, with a long-term focus on DevOps automation.
             My initial career goal is Cloud Engineer, growing toward a
-            DevSecOps-focused DevOps path.
+            DevOps Engineer role.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#about">

@@ -30,7 +30,7 @@ export function AboutSection() {
           <p>
             My initial target is Cloud Engineer, focused on cloud
             infrastructure and operations. Over time, I plan to build toward
-            DevOps with a DevSecOps focus, including secure CI/CD, automation
+            DevOps Engineering, including secure CI/CD, automation
             and deployment security.
           </p>
         </article>
@@ -47,7 +47,7 @@ export function AboutSection() {
             <span>Networking</span>
             <span>Secure operations</span>
             <span>Automation</span>
-            <span>DevSecOps</span>
+            <span>Secure CI/CD</span>
           </div>
         </article>
       </div>

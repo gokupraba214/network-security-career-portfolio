@@ -101,7 +101,7 @@ export const careerPathways: CareerPathway[] = [
       "Financial services, telecoms, healthcare and other software-led organisations",
     ],
     progression:
-      "Development, build/release, systems or cloud operations → DevOps/DevSecOps Engineer → senior platform, reliability or leadership roles; not guaranteed.",
+      "Cloud or development operations → DevOps Engineer → senior platform, reliability or engineering leadership roles.",
     sources: [
       {
         label: "Microsoft Learn: Training for DevOps engineers",
