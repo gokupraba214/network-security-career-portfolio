@@ -71,18 +71,6 @@ export function CareerPathsSection() {
 
                   <section className="career-detail">
                     <h4>
-                      <ShieldCheck size={16} aria-hidden="true" />
-                      Security responsibilities
-                    </h4>
-                    <ul>
-                      {pathway.securityResponsibilities.map((item) => (
-                        <li key={item}>{item}</li>
-                      ))}
-                    </ul>
-                  </section>
-
-                  <section className="career-detail">
-                    <h4>
                       <Code2 size={16} aria-hidden="true" />
                       Technical skills
                     </h4>

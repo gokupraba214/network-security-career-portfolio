@@ -43,18 +43,20 @@ export function DevelopmentPlanSection() {
                         </span>
                       )}
                     </div>
-                    <p>
-                      <strong>Practical activity</strong>
-                      {goal.activity}
-                    </p>
-                    <p>
-                      <strong>Expected evidence</strong>
-                      {goal.evidence}
-                    </p>
-                    <p className="development-goal-timeline">
-                      <strong>Timeline</strong>
-                      {goal.timeline}
-                    </p>
+                    <dl className="development-goal-details">
+                      <div>
+                        <dt>Activity</dt>
+                        <dd>{goal.activity}</dd>
+                      </div>
+                      <div>
+                        <dt>Evidence</dt>
+                        <dd>{goal.evidence}</dd>
+                      </div>
+                      <div>
+                        <dt>Timeline</dt>
+                        <dd>{goal.timeline}</dd>
+                      </div>
+                    </dl>
                   </article>
                 ))}
               </div>

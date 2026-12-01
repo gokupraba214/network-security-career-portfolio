@@ -732,6 +732,14 @@ button:focus-visible {
   padding: 0.45rem 0.75rem;
 }
 
+.network-responsibility-note {
+  max-width: 62rem;
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
 .market-evidence-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -930,7 +938,7 @@ button:focus-visible {
 .career-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: stretch;
+  align-items: start;
   gap: 1rem;
 }
 
@@ -1386,6 +1394,39 @@ button:focus-visible {
   gap: 0.9rem;
 }
 
+.transferable-strengths {
+  margin-top: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: var(--surface);
+  padding: 0.85rem 1rem;
+}
+
+.transferable-strengths h3 {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.transferable-strengths ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.transferable-strengths li {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.32rem 0.58rem;
+  color: #cbd9e2;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
 .skill-items {
   display: grid;
   gap: 0.85rem;
@@ -1470,6 +1511,7 @@ button:focus-visible {
 .competency-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
   gap: 0.9rem;
 }
 
@@ -1483,14 +1525,52 @@ button:focus-visible {
   font-size: 0.98rem;
 }
 
+.competency-details {
+  margin-top: 0.65rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.6rem;
+}
+
+.competency-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.74rem;
+  font-weight: 600;
+  list-style: none;
+}
+
+.competency-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.competency-details summary svg {
+  flex: 0 0 auto;
+  transition: transform 180ms ease;
+}
+
+.competency-details[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.competency-details > div {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+
 .competency-card p {
-  margin: 0.75rem 0 0;
-  font-size: 0.82rem;
+  margin: 0;
+  font-size: 0.77rem;
+  line-height: 1.5;
 }
 
 .competency-card p strong {
   display: block;
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.12rem;
   color: #cbd9e2;
   font-size: 0.75rem;
 }
@@ -1652,22 +1732,37 @@ button:focus-visible {
 }
 
 .development-goal p {
-  margin: 0.7rem 0 0;
+  margin: 0;
   color: var(--muted);
-  font-size: 0.8rem;
-  line-height: 1.55;
+  font-size: 0.76rem;
+  line-height: 1.45;
 }
 
-.development-goal p strong {
-  display: block;
-  margin-bottom: 0.18rem;
-  color: #cbd9e2;
-  font-size: 0.72rem;
-}
-
-.development-goal-timeline {
+.development-goal-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 0.8rem 0 0;
   border-top: 1px solid var(--line);
-  padding-top: 0.6rem;
+  padding-top: 0.65rem;
+}
+
+.development-goal-details dt {
+  margin-bottom: 0.22rem;
+  color: #cbd9e2;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.development-goal-details dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.development-goal-details > div:last-child dd {
+  color: var(--accent);
 }
 
 .reflection-layout {
@@ -1775,15 +1870,16 @@ html.has-scroll-reveal [data-reveal="visible"] {
   transition:
     opacity 350ms ease,
     transform 350ms ease;
-  transition-delay: var(--reveal-delay, 0ms);
 }
 
 html.has-scroll-reveal [data-reveal="pending"] {
+  transition-delay: 0ms;
   opacity: 0;
   transform: translateY(22px);
 }
 
 html.has-scroll-reveal [data-reveal="visible"] {
+  transition-delay: var(--reveal-delay, 0ms);
   opacity: 1;
   transform: translateY(0);
 }
@@ -1990,6 +2086,10 @@ html.has-scroll-reveal
     padding-block: 4rem;
   }
 
+  .development-goal-details {
+    grid-template-columns: 1fr;
+  }
+
   .evidence-preview-dialog {
     width: calc(100vw - 1rem);
     max-height: 96vh;
@@ -2054,6 +2154,10 @@ html.has-scroll-reveal
 }
 
 @media (min-width: 761px) and (max-width: 900px) {
+  .development-goal-details {
+    grid-template-columns: 1fr;
+  }
+
   .career-list {
     grid-template-columns: 1fr;
   }
@@ -2095,6 +2199,10 @@ html.has-scroll-reveal
 
   .career-purpose {
     min-height: 0;
+  }
+
+  .development-goal-details {
+    grid-template-columns: 1fr;
   }
 
   .employment-timeline {

@@ -14,7 +14,6 @@ export type CareerPathway = {
   qualifications: string[];
   industries: string[];
   progression: string;
-  securityResponsibilities: string[];
   sources: CareerSource[];
 };
 
@@ -53,11 +52,6 @@ export const careerPathways: CareerPathway[] = [
     ],
     progression:
       "Cloud support or operations → Cloud Engineer → senior cloud, platform, reliability or architecture roles; titles vary by employer.",
-    securityResponsibilities: [
-      "Segment workloads and limit exposure with VPCs, routes and scoped security groups.",
-      "Apply secure configuration, patching, encryption and logging; use IAM as a separate identity control.",
-      "Retain operational and network telemetry for detection and incident response.",
-    ],
     sources: [
       {
         label: "Microsoft Learn: Training for administrators (cross-cloud role reference)",
@@ -107,11 +101,6 @@ export const careerPathways: CareerPathway[] = [
     ],
     progression:
       "Development, build/release, systems or cloud operations → DevOps/DevSecOps Engineer → senior platform, reliability or leadership roles; not guaranteed.",
-    securityResponsibilities: [
-      "Secure CI/CD identities, credentials, build agents, source code and artifacts.",
-      "Integrate dependency, container and infrastructure checks into delivery.",
-      "Use controlled approvals, auditable deployments, secure defaults and tested recovery.",
-    ],
     sources: [
       {
         label: "Microsoft Learn: Training for DevOps engineers",
@@ -161,11 +150,6 @@ export const careerPathways: CareerPathway[] = [
     ],
     progression:
       "Security operations, infrastructure or cloud engineering → Cloud Security Engineer → senior cloud security, architecture or leadership roles; pathways vary.",
-    securityResponsibilities: [
-      "Apply layered identity, network, compute and data controls.",
-      "Validate segmentation, exposure, encryption, configuration and monitoring.",
-      "Support threat analysis, incident response, remediation and control improvement.",
-    ],
     sources: [
       {
         label: "AWS Well-Architected Framework: Security",

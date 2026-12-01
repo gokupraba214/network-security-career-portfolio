@@ -4,9 +4,9 @@
 
 ## Implementation status
 
-All eight assignment components are implemented in the Next.js portfolio and linked from the navigation. Career Paths, Network Security, Future Prospects, Skills, Development Plan, Personal Reflection, and Evidence & References are complete; evidence includes a consolidated APA 7 bibliography and two dated Malaysia job-market snapshots. The site has not been deployed, and animation polish remains deferred.
+All eight assignment components are implemented in the Next.js portfolio and linked from the navigation. Career Paths, Network Security, Future Prospects, Skills, Development Plan, Personal Reflection, and Evidence & References are complete; evidence includes a consolidated APA 7 bibliography and two dated Malaysia job-market snapshots. Animation polish is implemented. Deployment has not been completed.
 
-The website uses separate redacted copies for the AWS progress screenshot, backend test screenshot and Docker screenshot; original files remain unchanged. The six course-certificate PDFs include the owner's name and unique Coursera verification URLs and require the owner's publication review.
+The website uses separate redacted copies for the backend test screenshot and Docker screenshot; original files remain unchanged. It uses the original AWS progress screenshot at `public/evidence/training/aws-restart-progress.png` as requested; the screenshot visibly includes the account email. The owner has approved public display of all six course-certificate PDFs. They include the owner's name and unique Coursera verification URLs.
 
 ## 1. Hero / About
 
@@ -44,7 +44,7 @@ The implemented section presents three compact cards with role details available
 
 Each pathway also includes technical and professional skills, qualifications/certification examples, possible industries and a non-guaranteed career progression. Employer requirements vary. Sources are linked from the relevant role cards and included in the website bibliography.
 
-Two Malaysia-based Cloud Engineer advertisements were checked on December 1, 2026 and included as dated supporting evidence. Both are Randstad listings whose end employers are not named. The first is for Kuala Lumpur and closes December 6, 2026; the second is for Johor or Penang and closes January 27, 2027. Verify availability again before publication.
+Two Malaysia-based Cloud Engineer advertisements were checked on December 2, 2026 and included as dated supporting evidence. Both are Randstad listings whose end employers are not named, and both are experienced-role examples rather than entry-level specifications. The Kuala Lumpur listing requires 3–6 years and closes December 6, 2026; the Johor or Penang listing requires 4+ years of hands-on cloud engineering experience and closes January 27, 2027. Verify availability again before relying on them.
 
 ## 4. Selected Career and Network Security
 
@@ -153,13 +153,13 @@ My first committed action is: **“Complete an AWS VPC networking and security l
 Implemented evidence includes:
 - The supplied profile picture.
 - Three API Testing Platform screenshots; the backend test image has local filesystem paths obscured and the Docker image has its container identifier obscured.
-- The AWS re/Start progress image, with grade information obscured. AWS re/Start remains ongoing training, not a completed certification.
-- Six individual Google Cybersecurity course-completion certificate PDFs. The overall Google Cybersecurity Professional Certificate remains in progress.
+- The original AWS re/Start progress image at `public/evidence/training/aws-restart-progress.png`. AWS re/Start remains ongoing training, not a completed certification.
+- Six individual Google Cybersecurity course-completion certificate PDFs, approved by the owner for public display. The overall Google Cybersecurity Professional Certificate remains in progress.
 - A conceptual, original AWS VPC diagram.
-- Two genuine Randstad Malaysia Cloud Engineer advertisements checked December 1, 2026, linked to their original pages and marked with location, listed requirements and closing date.
+- Two genuine Randstad Malaysia Cloud Engineer advertisements checked December 2, 2026, linked to their original pages and marked with location, listed requirements and closing date.
 - A consolidated APA 7 bibliography for sources used in Career Paths, Network Security and Future Prospects.
 
-The original screenshots and certificate PDFs are not overwritten. The six PDFs contain the owner's name and unique Coursera verification URLs; the owner must decide whether to publish those identifiers. No Micron T2 profile screenshot is available because the owner no longer has access. Do not create fake evidence.
+Original screenshots and certificate PDFs are not overwritten. The original AWS screenshot currently used in the portfolio contains the account email. The six PDFs contain the owner's name and unique Coursera verification URLs, whose public display the owner has approved. No Micron T2 profile screenshot is available because the owner no longer has access. Do not create fake evidence.
 
 ## Last-reported progress labels
 

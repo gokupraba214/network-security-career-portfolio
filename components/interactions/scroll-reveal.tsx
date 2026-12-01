@@ -5,10 +5,14 @@ import { useEffect } from "react";
 export function ScrollReveal() {
   useEffect(() => {
     const targets = Array.from(
-      document.querySelectorAll<HTMLElement>(
-        "main > section, main > section article",
-      ),
-    );
+      document.querySelectorAll<HTMLElement>("main > section"),
+    ).flatMap((section) => {
+      const topLevelArticles = Array.from(
+        section.querySelectorAll<HTMLElement>("article"),
+      ).filter((article) => !article.parentElement?.closest("article"));
+
+      return topLevelArticles.length ? topLevelArticles : [section];
+    });
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     );

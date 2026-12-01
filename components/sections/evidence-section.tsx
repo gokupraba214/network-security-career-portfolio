@@ -171,10 +171,12 @@ export function EvidenceSection() {
             <div>
               <h3>Malaysia career-market evidence</h3>
               <p>
-                Two listings were open when checked on December 1, 2026. End
-                employers are not named on the advertisements; requirements
-                reflect these listings only and are not universal role
-                standards. Recheck availability before relying on them.
+                Both listings were open when checked on December 2, 2026. They
+                are experienced-role examples, not entry-level specifications:
+                one asks for 3–6 years and the other for 4+ years of hands-on
+                cloud engineering. End employers are not named; requirements
+                are listing-specific. Recheck availability before relying on
+                them.
               </p>
             </div>
           </div>

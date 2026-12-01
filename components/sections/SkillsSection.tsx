@@ -1,5 +1,6 @@
 import {
   BriefcaseBusiness,
+  ChevronDown,
   Cloud,
   Code2,
   Database,
@@ -10,6 +11,7 @@ import {
 import {
   competencyGoals,
   skillGroups,
+  transferableStrengths,
 } from "@/content/skills";
 
 const skillIcons = {
@@ -18,7 +20,6 @@ const skillIcons = {
   systems: Server,
   devops: Workflow,
   programming: Code2,
-  backend: Code2,
   database: Database,
   operations: BriefcaseBusiness,
 } as const;
@@ -73,6 +74,15 @@ export function SkillsSection() {
         })}
       </div>
 
+      <div className="transferable-strengths">
+        <h3>Transferable strengths</h3>
+        <ul>
+          {transferableStrengths.map((strength) => (
+            <li key={strength}>{strength}</li>
+          ))}
+        </ul>
+      </div>
+
       <div className="competency-section">
         <div className="competency-heading">
           <div>
@@ -86,14 +96,22 @@ export function SkillsSection() {
             <article className="competency-card" key={goal.title}>
               <span className="status-label">Future goal</span>
               <h4>{goal.title}</h4>
-              <p>
-                <strong>Practical activity</strong>
-                {goal.activity}
-              </p>
-              <p>
-                <strong>Expected evidence</strong>
-                {goal.evidence}
-              </p>
+              <details className="competency-details">
+                <summary>
+                  <span>Practical activity &amp; expected evidence</span>
+                  <ChevronDown size={16} aria-hidden="true" />
+                </summary>
+                <div>
+                  <p>
+                    <strong>Practical activity</strong>
+                    {goal.activity}
+                  </p>
+                  <p>
+                    <strong>Expected evidence</strong>
+                    {goal.evidence}
+                  </p>
+                </div>
+              </details>
             </article>
           ))}
         </div>

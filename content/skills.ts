@@ -21,7 +21,6 @@ export type SkillGroup = {
     | "systems"
     | "devops"
     | "programming"
-    | "backend"
     | "database"
     | "operations";
   title: string;
@@ -94,7 +93,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     icon: "programming",
-    title: "Programming",
+    title: "Programming & Backend",
     skills: [
       {
         name: "Python",
@@ -113,21 +112,11 @@ export const skillGroups: SkillGroup[] = [
           { type: "project", label: "API Testing Platform · ongoing project" },
         ],
       },
-    ],
-  },
-  {
-    icon: "backend",
-    title: "Backend development",
-    skills: [
       {
         name: "FastAPI",
         experience: [
           { type: "project", label: "API Testing Platform · ongoing project" },
         ],
-      },
-      {
-        name: "PHP",
-        experience: [{ type: "internship", label: "Bluedale · internship" }],
       },
     ],
   },
@@ -157,6 +146,13 @@ export const skillGroups: SkillGroup[] = [
       },
     ],
   },
+];
+
+export const transferableStrengths = [
+  "Troubleshooting and log analysis",
+  "Development environment setup",
+  "Independent learning",
+  "Teamwork and knowledge sharing",
 ];
 
 export const competencyGoals: CompetencyGoal[] = [

@@ -39,7 +39,7 @@ All eight sections are implemented and accessible from the site navigation. Care
 - `app/` — Next.js application and site styling
 - `components/sections/` — portfolio sections and navigation
 - `content/` — section content, evidence, job-market snapshots and bibliography data
-- `public/evidence/` — supplied project/training evidence and separate redacted image copies
+- `public/evidence/` — supplied project/training evidence and public redacted image copies
 - `PROJECT_BRIEF.md`, `CONTENT.md`, `DESIGN_GUIDELINES.md`, `TECHNICAL_REQUIREMENTS.md` — project and assignment planning
 - `REFERENCES.md` — deduplicated APA 7 bibliography and owner-supplied links
 
@@ -60,6 +60,6 @@ npm run build
 
 ## Evidence and publication review
 
-Separate redacted copies are used for the AWS progress image, backend test screenshot and Docker screenshot; the original assets are preserved. The six original course-certificate PDFs include the owner's name and unique Coursera verification URLs. The owner should review and approve their public exposure before publishing the site. Job-market listings are time-sensitive and should be rechecked before final publication.
+Public redacted copies are used for the backend test screenshot and Docker screenshot; the original assets are preserved. The original AWS progress screenshot at `public/evidence/training/aws-restart-progress.png` is used as requested and visibly includes the account email. The owner has approved public display of all six Coursera course-certificate PDFs; they include the owner's name and unique verification URLs. Job-market listings are time-sensitive and should be rechecked before relying on them.
 
-Animation polish and deployment have not been started.
+Animation polish is implemented. Deployment has not been completed.
