@@ -20,10 +20,9 @@ export function ScrollReveal() {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            (entry.target as HTMLElement).dataset.reveal = "visible";
-            observer.unobserve(entry.target);
-          }
+          (entry.target as HTMLElement).dataset.reveal = entry.isIntersecting
+            ? "visible"
+            : "pending";
         });
       },
       { threshold: 0.02, rootMargin: "0px 0px -48px 0px" },

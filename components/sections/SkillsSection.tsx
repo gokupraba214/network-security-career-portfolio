@@ -79,7 +79,6 @@ export function SkillsSection() {
             <p className="eyebrow">Future learning goals</p>
             <h3>Competency gaps to develop</h3>
           </div>
-          <p>These are goals, not claims of current proficiency.</p>
         </div>
 
         <div className="competency-grid">

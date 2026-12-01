@@ -64,7 +64,7 @@ export const googleCybersecurityCourses: CourseEvidence[] = [
 export const awsRestartEvidence = {
   title: "AWS re/Start training progress",
   description:
-    "Ongoing training with reported practice in EC2, S3, VPC, Linux, SSH, databases, Python, security, networking, IAM and CloudWatch. Grade columns are obscured in this copy.",
-  src: "/evidence/training/aws-restart-progress-redacted.png",
-  alt: "Redacted AWS re/Start learning platform progress page showing course modules; grade information is hidden.",
+    "AWS re/Start course dashboard documenting ongoing training.",
+  src: "/evidence/training/aws-restart-progress.png",
+  alt: "AWS re/Start course dashboard showing current course activity.",
 };

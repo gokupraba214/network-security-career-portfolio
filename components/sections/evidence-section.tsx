@@ -6,6 +6,7 @@ import {
 } from "@/content/evidence";
 import { malaysiaJobEvidence } from "@/content/job-market-evidence";
 import { portfolioReferences } from "@/content/references";
+import { EvidencePreview } from "@/components/interactions/evidence-preview";
 
 function getPublicPdfPath(fileName: string) {
   return `/evidence/certifications/${encodeURIComponent(fileName)}`;
@@ -51,13 +52,23 @@ export function EvidenceSection() {
             {apiProjectEvidence.map((item) => (
               <article className="evidence-card" key={item.src}>
                 <div className="evidence-image">
-                  <Image
-                    src={item.src}
+                  <EvidencePreview
                     alt={item.alt}
-                    width={1832}
+                    className="evidence-image-trigger"
                     height={867}
-                    sizes="(max-width: 480px) 100vw, (max-width: 760px) 50vw, 33vw"
-                  />
+                    kind="image"
+                    src={item.src}
+                    title={item.title}
+                    width={1832}
+                  >
+                    <Image
+                      src={item.src}
+                      alt=""
+                      width={1832}
+                      height={867}
+                      sizes="(max-width: 480px) 100vw, (max-width: 760px) 50vw, 33vw"
+                    />
+                  </EvidencePreview>
                 </div>
                 <div className="evidence-card-body">
                   <h4>{item.title}</h4>
@@ -80,23 +91,36 @@ export function EvidenceSection() {
               <span className="status-label">In progress · training</span>
               <h4>{awsRestartEvidence.title}</h4>
               <p>{awsRestartEvidence.description}</p>
-              <a
+              <EvidencePreview
+                alt={awsRestartEvidence.alt}
                 className="evidence-link"
-                href={awsRestartEvidence.src}
-                target="_blank"
-                rel="noreferrer"
+                height={867}
+                kind="image"
+                src={awsRestartEvidence.src}
+                title={awsRestartEvidence.title}
+                width={1615}
               >
                 View AWS re/Start progress image
-              </a>
+              </EvidencePreview>
             </div>
             <div className="training-card-image">
-              <Image
-                src={awsRestartEvidence.src}
+              <EvidencePreview
                 alt={awsRestartEvidence.alt}
-                width={1615}
+                className="training-image-trigger"
                 height={867}
-                sizes="(max-width: 760px) 100vw, 50vw"
-              />
+                kind="image"
+                src={awsRestartEvidence.src}
+                title={awsRestartEvidence.title}
+                width={1615}
+              >
+                <Image
+                  src={awsRestartEvidence.src}
+                  alt=""
+                  width={1615}
+                  height={867}
+                  sizes="(max-width: 760px) 100vw, 50vw"
+                />
+              </EvidencePreview>
             </div>
           </article>
         </section>
@@ -127,15 +151,14 @@ export function EvidenceSection() {
                     </span>
                     <h4>{course.title}</h4>
                     <p>Individual course completion certificate (PDF).</p>
-                    <a
+                    <EvidencePreview
                       className="evidence-link"
-                      href={pdfPath}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={`View the course certificate for ${course.title} as a PDF`}
+                      kind="pdf"
+                      src={pdfPath}
+                      title={`${course.title} certificate`}
                     >
-                      View course certificate (PDF) ↗
-                    </a>
+                      View course certificate (PDF)
+                    </EvidencePreview>
                   </div>
                 </article>
               );
