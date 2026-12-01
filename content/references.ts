@@ -124,7 +124,7 @@ export const portfolioReferences: PortfolioReference[] = [
     date: "n.d.",
     title: "Cloud Engineer (AWS) (Pasir Gudang, Johor or Penang)",
     descriptor: "Job advertisement",
-    retrievalDate: "December 1, 2026",
+    retrievalDate: "December 2, 2026",
     href: "https://www.randstad.com.my/jobs/cloud-engineer-aws-pasir-gudang-johor-or-penang_kuala-lumpur_47832080/",
   },
   {
@@ -132,6 +132,7 @@ export const portfolioReferences: PortfolioReference[] = [
     date: "2026, October 8",
     title: "Cloud Engineer",
     descriptor: "Job advertisement",
+    retrievalDate: "December 2, 2026",
     href: "https://www.randstad.com.my/jobs/cloud-engineer_kuala-lumpur_47569883/",
   },
   {

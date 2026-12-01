@@ -1,4 +1,5 @@
 import { developmentStages } from "@/content/development-plan";
+import { ChevronDown } from "lucide-react";
 
 export function DevelopmentPlanSection() {
   return (
@@ -43,20 +44,26 @@ export function DevelopmentPlanSection() {
                         </span>
                       )}
                     </div>
-                    <dl className="development-goal-details">
-                      <div>
-                        <dt>Activity</dt>
-                        <dd>{goal.activity}</dd>
-                      </div>
-                      <div>
-                        <dt>Evidence</dt>
-                        <dd>{goal.evidence}</dd>
-                      </div>
-                      <div>
-                        <dt>Timeline</dt>
-                        <dd>{goal.timeline}</dd>
-                      </div>
-                    </dl>
+                    <details className="development-goal-details">
+                      <summary>
+                        <span>Activity, evidence &amp; timeline</span>
+                        <ChevronDown size={16} aria-hidden="true" />
+                      </summary>
+                      <dl className="development-goal-info">
+                        <div>
+                          <dt>Activity</dt>
+                          <dd>{goal.activity}</dd>
+                        </div>
+                        <div>
+                          <dt>Evidence</dt>
+                          <dd>{goal.evidence}</dd>
+                        </div>
+                        <div>
+                          <dt>Timeline</dt>
+                          <dd>{goal.timeline}</dd>
+                        </div>
+                      </dl>
+                    </details>
                   </article>
                 ))}
               </div>

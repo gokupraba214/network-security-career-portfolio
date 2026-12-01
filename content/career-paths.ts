@@ -71,7 +71,8 @@ export const careerPathways: CareerPathway[] = [
     icon: "workflow",
     title: "DevOps Engineer",
     direction: "Long-term career goal",
-    purpose: "Automates software development, testing and deployment.",
+    purpose:
+      "Automates software delivery and integrates security into development and deployment workflows.",
     responsibilities: [
       "Build CI/CD workflows for builds, tests, releases and deployments.",
       "Automate infrastructure and operations with code and version control.",

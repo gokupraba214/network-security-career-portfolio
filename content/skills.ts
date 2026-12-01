@@ -89,6 +89,12 @@ export const skillGroups: SkillGroup[] = [
           { type: "project", label: "API Testing Platform · ongoing project" },
         ],
       },
+      {
+        name: "GitHub Actions / CI workflow",
+        experience: [
+          { type: "project", label: "API Testing Platform · ongoing project" },
+        ],
+      },
     ],
   },
   {
@@ -104,6 +110,10 @@ export const skillGroups: SkillGroup[] = [
       },
       {
         name: "PHP and JavaScript",
+        experience: [{ type: "internship", label: "Bluedale · internship" }],
+      },
+      {
+        name: "HTML, CSS and Bootstrap",
         experience: [{ type: "internship", label: "Bluedale · internship" }],
       },
       {

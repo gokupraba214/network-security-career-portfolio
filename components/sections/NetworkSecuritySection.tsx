@@ -380,12 +380,6 @@ export function NetworkSecuritySection() {
         </article>
       </div>
 
-      <p className="network-responsibility-note">
-        Cloud Engineer security responsibilities include segmenting workloads,
-        limiting exposure, securing traffic and access, and monitoring for
-        incidents.
-      </p>
-
       <details className="network-sources">
         <summary>
           Research sources

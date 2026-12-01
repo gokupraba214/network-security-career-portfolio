@@ -11,9 +11,7 @@ export function AboutSection() {
     <section className="section-shell" id="about" aria-labelledby="about-title">
       <div className="section-heading">
         <p className="eyebrow">01 / Academic background</p>
-        <h2 id="about-title">
-          My Academic Background, Interests and Career Direction
-        </h2>
+        <h2 id="about-title">About Me</h2>
         <p>
           I am studying software development and building on enterprise IT
           operations experience as I move toward cloud infrastructure and
@@ -84,11 +82,9 @@ export function AboutSection() {
               </span>
             </div>
             <p className="employment-summary">
-              Worked with one other developer in a two-person team on a web
-              application providing guides to tourism destinations in Malaysia.
-              Contributed to development, improvement, testing and
-              implementation; this was collaborative work, not a solo-built
-              application.
+              Worked with one other developer on a tourism-guide app for
+              destinations in Malaysia, contributing to development, testing
+              and implementation.
             </p>
             <div className="employment-tags" aria-label="Technologies used">
               {["HTML", "CSS", "JavaScript", "PHP", "MySQL", "Bootstrap"].map(
@@ -128,8 +124,7 @@ export function AboutSection() {
             <ul className="employment-responsibilities">
               <li>
                 Applied incident-management processes; monitored Remedy queues
-                and Patrol or similar IT alerts, including cases escalated by
-                analysts.
+                and Patrol alerts, including cases escalated by analysts.
               </li>
               <li>
                 Used troubleshooting guides and knowledge-base articles to

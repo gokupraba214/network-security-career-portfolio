@@ -38,9 +38,9 @@ Microsoft. (n.d.). *Training for administrators*. Microsoft Learn. https://learn
 
 Microsoft. (n.d.). *Training for DevOps engineers*. Microsoft Learn. https://learn.microsoft.com/en-us/training/career-paths/devops-engineer
 
-Randstad. (n.d.). *Cloud Engineer (AWS) (Pasir Gudang, Johor or Penang)* [Job advertisement]. Retrieved December 1, 2026, from https://www.randstad.com.my/jobs/cloud-engineer-aws-pasir-gudang-johor-or-penang_kuala-lumpur_47832080/
+Randstad. (n.d.). *Cloud Engineer (AWS) (Pasir Gudang, Johor or Penang)* [Job advertisement]. Retrieved December 2, 2026, from https://www.randstad.com.my/jobs/cloud-engineer-aws-pasir-gudang-johor-or-penang_kuala-lumpur_47832080/
 
-Randstad. (2026, October 8). *Cloud Engineer* [Job advertisement]. https://www.randstad.com.my/jobs/cloud-engineer_kuala-lumpur_47569883/
+Randstad. (2026, October 8). *Cloud Engineer* [Job advertisement]. Retrieved December 2, 2026, from https://www.randstad.com.my/jobs/cloud-engineer_kuala-lumpur_47569883/
 
 Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020). *Zero trust architecture* (NIST SP 800-207). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.SP.800-207
 

@@ -732,14 +732,6 @@ button:focus-visible {
   padding: 0.45rem 0.75rem;
 }
 
-.network-responsibility-note {
-  max-width: 62rem;
-  margin: 1rem 0 0;
-  color: var(--muted);
-  font-size: 0.82rem;
-  line-height: 1.55;
-}
-
 .market-evidence-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1739,29 +1731,59 @@ button:focus-visible {
 }
 
 .development-goal-details {
+  margin: 0.7rem 0 0;
+  border-top: 1px solid var(--line);
+  padding-top: 0.6rem;
+}
+
+.development-goal-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  color: #cbd9e2;
+  cursor: pointer;
+  font-size: 0.72rem;
+  font-weight: 600;
+  list-style: none;
+}
+
+.development-goal-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.development-goal-details summary svg {
+  flex: 0 0 auto;
+  color: var(--accent);
+  transition: transform 180ms ease;
+}
+
+.development-goal-details[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.development-goal-info {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.65rem;
-  margin: 0.8rem 0 0;
-  border-top: 1px solid var(--line);
-  padding-top: 0.65rem;
+  margin: 0.7rem 0 0;
 }
 
-.development-goal-details dt {
+.development-goal-info dt {
   margin-bottom: 0.22rem;
   color: #cbd9e2;
   font-size: 0.68rem;
   font-weight: 700;
 }
 
-.development-goal-details dd {
+.development-goal-info dd {
   margin: 0;
   color: var(--muted);
   font-size: 0.75rem;
   line-height: 1.45;
 }
 
-.development-goal-details > div:last-child dd {
+.development-goal-info > div:last-child dd {
   color: var(--accent);
 }
 
@@ -2086,7 +2108,7 @@ html.has-scroll-reveal
     padding-block: 4rem;
   }
 
-  .development-goal-details {
+  .development-goal-info {
     grid-template-columns: 1fr;
   }
 
@@ -2154,7 +2176,7 @@ html.has-scroll-reveal
 }
 
 @media (min-width: 761px) and (max-width: 900px) {
-  .development-goal-details {
+  .development-goal-info {
     grid-template-columns: 1fr;
   }
 
@@ -2201,7 +2223,7 @@ html.has-scroll-reveal
     min-height: 0;
   }
 
-  .development-goal-details {
+  .development-goal-info {
     grid-template-columns: 1fr;
   }
 

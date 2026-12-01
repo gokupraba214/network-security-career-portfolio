@@ -16,13 +16,14 @@ export const futureProspects: FutureProspect[] = [
   {
     icon: "layers",
     title: "Infrastructure as Code & Automation",
-    summary: "Automates cloud infrastructure provisioning and configuration.",
+    summary:
+      "Automates cloud infrastructure provisioning and configuration (HashiCorp, n.d.).",
     impact:
       "Cloud Engineers will increasingly use automation to manage infrastructure consistently.",
     skills: ["Terraform", "Infrastructure automation"],
     sources: [
       {
-        label: "Source",
+        label: "Terraform documentation",
         href: "https://developer.hashicorp.com/terraform/intro",
       },
     ],
@@ -31,13 +32,13 @@ export const futureProspects: FutureProspect[] = [
     icon: "kubernetes",
     title: "Cloud-native Technologies",
     summary:
-      "Containers and Kubernetes support the deployment and management of cloud applications.",
+      "Containers and Kubernetes support the deployment and management of cloud applications (Kubernetes Authors, n.d.).",
     impact:
       "Cloud Engineers need to understand containerised workloads and their infrastructure.",
     skills: ["Docker", "Kubernetes"],
     sources: [
       {
-        label: "Source",
+        label: "Kubernetes: Overview",
         href: "https://kubernetes.io/docs/concepts/overview/",
       },
     ],
@@ -46,13 +47,13 @@ export const futureProspects: FutureProspect[] = [
     icon: "zero-trust",
     title: "Zero Trust Security",
     summary:
-      "Requires access to be verified rather than automatically trusted based on network location.",
+      "Requires access to be verified rather than automatically trusted based on network location (Cybersecurity and Infrastructure Security Agency [CISA], 2023; Rose et al., 2020).",
     impact:
       "Cloud Engineers need to implement stronger identity and access controls.",
     skills: ["IAM", "Least privilege", "Network segmentation"],
     sources: [
       {
-        label: "CISA Zero Trust Maturity Model",
+        label: "CISA: Zero Trust Maturity Model",
         href: "https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model",
       },
       {

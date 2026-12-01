@@ -21,7 +21,7 @@ export const reflectionAnswers: ReflectionAnswer[] = [
     number: "03",
     question: "Which existing skills could help me enter this career?",
     response:
-      "At Micron, almost three years of enterprise IT support developed my experience in incident management, monitoring and troubleshooting, alongside networking fundamentals and Active Directory. I progressed from T1 to T2 and consistently achieved KPIs; I did not attain T3. My Bluedale web-development internship added experience working in a two-person team. I am also continuing AWS re/Start and Google Cybersecurity learning, while my local API Testing and Regression Testing Platform gives me an ongoing place to practise development and Docker-based workflows. These are transferable foundations, not previous cloud-engineering employment.",
+      "My Micron experience in troubleshooting, incident management, monitoring, networking and Active Directory gives me a foundation for cloud operations. Bluedale and my local API Testing Platform add web-development and Docker workflow practice, while AWS re/Start and Google Cybersecurity provide current structured learning. These are transferable foundations, not cloud-engineering employment.",
   },
   {
     number: "04",
