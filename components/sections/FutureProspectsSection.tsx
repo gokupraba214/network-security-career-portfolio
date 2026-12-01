@@ -1,19 +1,9 @@
-import {
-  Activity,
-  Cloud,
-  KeyRound,
-  Layers,
-  ShieldCheck,
-  Workflow,
-} from "lucide-react";
+import { Cloud, KeyRound, Layers } from "lucide-react";
 import { futureProspects } from "@/content/future-prospects";
 
 const prospectIcons = {
   layers: Layers,
-  platform: Workflow,
   kubernetes: Cloud,
-  ai: Activity,
-  "supply-chain": ShieldCheck,
   "zero-trust": KeyRound,
 } as const;
 
@@ -27,10 +17,6 @@ export function FutureProspectsSection() {
       <div className="section-heading">
         <p className="eyebrow">04 / Future prospects</p>
         <h2 id="future-prospects-title">Future Prospects</h2>
-        <p>
-          These trends may shape Cloud Engineer responsibilities and learning;
-          survey findings reflect their study samples.
-        </p>
       </div>
 
       <div className="future-grid">
@@ -47,14 +33,11 @@ export function FutureProspectsSection() {
               </div>
               <p className="future-summary">{prospect.summary}</p>
               <div className="future-impact">
-                <h4>Cloud Engineer impact</h4>
+                <h4>Career impact</h4>
                 <p>{prospect.impact}</p>
               </div>
-              {prospect.evidence && (
-                <p className="future-evidence">{prospect.evidence}</p>
-              )}
               <div className="future-skill-list">
-                <h4>Skills to build</h4>
+                <h4>Skills</h4>
                 <ul>
                   {prospect.skills.map((skill) => (
                     <li key={skill}>{skill}</li>

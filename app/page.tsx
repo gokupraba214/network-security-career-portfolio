@@ -7,6 +7,7 @@ import { HeroSection } from "@/components/sections/hero-section";
 import { NetworkSecuritySection } from "@/components/sections/NetworkSecuritySection";
 import { ReflectionSection } from "@/components/sections/ReflectionSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
+import { ScrollReveal } from "@/components/interactions/scroll-reveal";
 import { SiteHeader } from "@/components/navigation/site-header";
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
       >
         Skip to content
       </a>
+      <ScrollReveal />
       <SiteHeader />
       <main id="main-content">
         <HeroSection />

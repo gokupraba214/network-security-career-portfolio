@@ -28,21 +28,7 @@ Amazon Web Services. (n.d.). *What is Amazon VPC?* Amazon VPC User Guide. https:
 
 Amazon Web Services. (n.d.). *What is IAM?* AWS Identity and Access Management User Guide. https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html
 
-Amazon Web Services. (n.d.). *What is the AWS assistant?* AWS Assistant User Guide. https://docs.aws.amazon.com/assistant/latest/userguide/what-is.html
-
-Chandramouli, R., Kautz, F., & Torres-Arias, S. (2024). *Strategies for the integration of software supply chain security in DevSecOps CI/CD pipelines* (NIST SP 800-204D). National Institute of Standards and Technology. https://csrc.nist.gov/pubs/sp/800/204/d/final
-
-Cloud Native Computing Foundation. (n.d.). *CNCF platforms white paper*. https://tag-app-delivery.cncf.io/whitepapers/platforms/
-
-Cloud Native Computing Foundation. (2026, January 20). *The CNCF annual cloud native survey: The infrastructure of AI's future*. https://www.cncf.io/reports/the-cncf-annual-cloud-native-survey/
-
-Cloud Native Computing Foundation. (2026, November 10). *The CNCF technology radar Q3 2026*. https://www.cncf.io/reports/the-cncf-technology-radar-q3-2026/
-
-Cloud Native Computing Foundation & SlashData. (2026, November 10). *The state of cloud native development Q3 2026*. https://www.cncf.io/reports/the-state-of-cloud-native-development-q3-2026/
-
 Cybersecurity and Infrastructure Security Agency. (2023, April 11). *Zero Trust Maturity Model* (Version 2.0). https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model
-
-DORA. (2025). *The state of AI-assisted software development 2025*. https://dora.dev/research/2025/dora-report/
 
 HashiCorp. (n.d.). *What is Terraform?* https://developer.hashicorp.com/terraform/intro
 

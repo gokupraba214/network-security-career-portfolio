@@ -28,10 +28,14 @@ body {
 
 a {
   color: inherit;
+  transition:
+    color 160ms ease,
+    text-decoration-color 160ms ease;
 }
 
 a:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+button:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
@@ -89,21 +93,79 @@ summary:focus-visible {
 
 .site-nav {
   display: flex;
+  flex: 1;
   align-items: center;
-  gap: 1.6rem;
+  justify-content: flex-end;
+  gap: 0.2rem;
 }
 
 .site-nav a,
 .site-footer a {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 0.78rem;
   text-decoration: none;
-  transition: color 160ms ease;
+  white-space: nowrap;
+}
+
+.site-nav a {
+  border: 1px solid transparent;
+  border-radius: 0.55rem;
+  padding: 0.48rem 0.55rem;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
 }
 
 .site-nav a:hover,
 .site-footer a:hover {
   color: var(--accent);
+}
+
+.site-nav a[aria-current="location"] {
+  border-color: rgb(110 217 206 / 20%);
+  background: rgb(110 217 206 / 9%);
+  color: var(--accent);
+}
+
+.menu-toggle {
+  display: none;
+  min-height: 2.6rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: var(--surface);
+  color: var(--foreground);
+  padding: 0.55rem 0.75rem;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease,
+    transform 120ms ease;
+}
+
+.menu-toggle svg {
+  transition: transform 180ms ease;
+}
+
+.menu-toggle[aria-expanded="true"] svg {
+  transform: rotate(90deg);
+}
+
+.menu-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.menu-toggle:active,
+.button:active {
+  transform: scale(0.98);
 }
 
 .hero {
@@ -175,7 +237,8 @@ summary:focus-visible {
   transition:
     border-color 160ms ease,
     background-color 160ms ease,
-    color 160ms ease;
+    color 160ms ease,
+    transform 120ms ease;
 }
 
 .button-primary {
@@ -208,6 +271,7 @@ summary:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 260ms ease;
 }
 
 .section-shell {
@@ -300,14 +364,6 @@ summary:focus-visible {
   margin: 0;
   font-size: clamp(1.5rem, 3vw, 2rem);
   letter-spacing: -0.035em;
-}
-
-.employment-heading > p {
-  max-width: 24rem;
-  margin: 0;
-  color: var(--muted);
-  font-size: 0.88rem;
-  line-height: 1.6;
 }
 
 .employment-timeline {
@@ -524,10 +580,6 @@ summary:focus-visible {
   height: 100%;
   object-fit: cover;
   transition: transform 220ms ease;
-}
-
-.evidence-card:hover .evidence-image img {
-  transform: scale(1.025);
 }
 
 .evidence-card-body {
@@ -752,6 +804,15 @@ summary:focus-visible {
   color: var(--accent);
 }
 
+.career-role-icon svg,
+.network-control-icon svg,
+.future-icon svg,
+.skill-icon svg {
+  transition:
+    color 180ms ease,
+    transform 180ms ease;
+}
+
 .career-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -768,11 +829,6 @@ summary:focus-visible {
   transition:
     border-color 160ms ease,
     transform 160ms ease;
-}
-
-.career-card:hover {
-  transform: translateY(-2px);
-  border-color: rgb(110 217 206 / 48%);
 }
 
 .career-card-heading {
@@ -833,6 +889,11 @@ summary:focus-visible {
 
 .career-details summary {
   padding-block: 0.8rem 0.2rem;
+}
+
+.career-details summary svg,
+.network-sources summary svg {
+  transition: transform 180ms ease;
 }
 
 .career-details summary::-webkit-details-marker,
@@ -1037,10 +1098,6 @@ summary:focus-visible {
   padding: 1rem;
 }
 
-.network-control-card:hover {
-  border-color: rgb(110 217 206 / 42%);
-}
-
 .network-control-heading {
   display: flex;
   align-items: center;
@@ -1170,15 +1227,6 @@ summary:focus-visible {
 
 .future-impact p {
   margin: 0.35rem 0 0;
-}
-
-.future-evidence {
-  margin: 0.7rem 0 0;
-  border-left: 2px solid var(--accent);
-  padding: 0.15rem 0 0.15rem 0.65rem;
-  color: #c1d0da;
-  font-size: 0.78rem;
-  line-height: 1.55;
 }
 
 .future-skill-list {
@@ -1403,6 +1451,10 @@ summary:focus-visible {
   color: var(--accent);
   font-size: 0.72rem;
   font-weight: 700;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
 }
 
 .development-stage-card {
@@ -1604,6 +1656,194 @@ summary:focus-visible {
   font-size: 0.96rem;
 }
 
+html.has-scroll-reveal [data-reveal="pending"] {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+html.has-scroll-reveal [data-reveal="visible"] {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 350ms ease,
+    transform 350ms ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+:where(
+    .info-panel,
+    .career-card,
+    .network-control-card,
+    .future-card,
+    .skill-card,
+    .competency-card,
+    .development-stage-card,
+    .development-goal,
+    .evidence-card,
+    .training-card,
+    .market-evidence-card,
+    .reflection-highlight
+  ) {
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+:where(
+    .info-panel,
+    .career-card,
+    .network-control-card,
+    .future-card,
+    .skill-card,
+    .competency-card,
+    .development-stage-card,
+    .development-goal,
+    .evidence-card,
+    .training-card,
+    .market-evidence-card,
+    .reflection-highlight
+  ):hover,
+:where(
+    .info-panel,
+    .career-card,
+    .network-control-card,
+    .future-card,
+    .skill-card,
+    .competency-card,
+    .development-stage-card,
+    .development-goal,
+    .evidence-card,
+    .training-card,
+    .market-evidence-card,
+    .reflection-highlight
+  ):focus-within {
+  border-color: rgb(110 217 206 / 48%);
+}
+
+html.has-scroll-reveal main > section article[data-reveal="visible"]:hover,
+html.has-scroll-reveal
+  main
+  > section
+  article[data-reveal="visible"]:focus-within {
+  transform: translateY(-2px);
+  transition-delay: 0ms;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :where(
+      .info-panel,
+      .career-card,
+      .network-control-card,
+      .future-card,
+      .skill-card,
+      .competency-card,
+      .development-stage-card,
+      .development-goal,
+      .evidence-card,
+      .training-card,
+      .market-evidence-card,
+      .reflection-highlight
+    ):hover,
+  :where(
+      .info-panel,
+      .career-card,
+      .network-control-card,
+      .future-card,
+      .skill-card,
+      .competency-card,
+      .development-stage-card,
+      .development-goal,
+      .evidence-card,
+      .training-card,
+      .market-evidence-card,
+      .reflection-highlight
+    ):focus-within {
+    transform: translateY(-2px);
+    box-shadow: 0 0.8rem 2rem rgb(0 0 0 / 16%);
+  }
+
+  .portrait-frame:hover img,
+  .evidence-card:hover .evidence-image img,
+  .evidence-card:focus-within .evidence-image img {
+    transform: scale(1.025);
+  }
+
+  .button:hover {
+    transform: translateY(-1px);
+  }
+
+  .button:active {
+    transform: scale(0.98);
+  }
+
+  .development-stage:hover .development-stage-marker,
+  .development-stage:focus-within .development-stage-marker {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.25rem rgb(110 217 206 / 10%);
+    transform: scale(1.06);
+  }
+
+  .career-card:hover .career-role-icon svg,
+  .career-card:focus-within .career-role-icon svg,
+  .network-control-card:hover .network-control-icon svg,
+  .network-control-card:focus-within .network-control-icon svg,
+  .future-card:hover .future-icon svg,
+  .future-card:focus-within .future-icon svg,
+  .skill-card:hover .skill-icon svg,
+  .skill-card:focus-within .skill-icon svg {
+    transform: scale(1.06);
+  }
+}
+
+@media (max-width: 1180px) {
+  .header-inner {
+    position: relative;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    padding-block: 0.75rem;
+  }
+
+  .menu-toggle {
+    display: none;
+    margin-left: auto;
+  }
+
+  html.has-client-navigation .menu-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav {
+    width: 100%;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.2rem;
+    overflow: visible;
+    border-top: 1px solid var(--line);
+    padding-block: 0.55rem 0.15rem;
+  }
+
+  .site-nav a {
+    border-radius: 0.45rem;
+    padding: 0.65rem 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .site-nav a[aria-current="location"] {
+    background: rgb(110 217 206 / 8%);
+  }
+
+  html.has-client-navigation .site-nav:not(.is-open) {
+    display: none;
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+}
+
 @media (max-width: 760px) {
   .header-inner,
   .section-shell,
@@ -1613,23 +1853,7 @@ summary:focus-visible {
   }
 
   .header-inner {
-    align-items: flex-start;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0.5rem;
-    padding-block: 0.85rem;
-  }
-
-  .site-nav {
-    width: 100%;
-    gap: 1.2rem;
-    overflow-x: auto;
-    padding-block: 0.25rem;
-    scrollbar-width: thin;
-  }
-
-  .site-nav a {
-    white-space: nowrap;
+    justify-content: space-between;
   }
 
   .hero-inner {
@@ -1690,21 +1914,6 @@ summary:focus-visible {
 }
 
 @media (min-width: 761px) and (max-width: 900px) {
-  .header-inner {
-    align-items: flex-start;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0.5rem;
-    padding-block: 0.85rem;
-  }
-
-  .site-nav {
-    width: 100%;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 0.65rem 1rem;
-  }
-
   .career-list {
     grid-template-columns: 1fr;
   }
@@ -1763,5 +1972,15 @@ summary:focus-visible {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  html.has-scroll-reveal [data-reveal="pending"],
+  html.has-scroll-reveal [data-reveal="visible"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    transition-delay: 0ms;
   }
 }

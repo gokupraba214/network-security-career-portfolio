@@ -4,108 +4,41 @@ export type FutureProspectSource = {
 };
 
 export type FutureProspect = {
-  icon: "layers" | "platform" | "kubernetes" | "ai" | "supply-chain" | "zero-trust";
+  icon: "layers" | "kubernetes" | "zero-trust";
   title: string;
   summary: string;
   impact: string;
   skills: string[];
-  evidence?: string;
   sources: FutureProspectSource[];
 };
 
 export const futureProspects: FutureProspect[] = [
   {
     icon: "layers",
-    title: "Infrastructure as Code & automation",
-    summary:
-      "Versioned, reusable configuration provisions cloud resources consistently.",
+    title: "Infrastructure as Code & Automation",
+    summary: "Automates cloud infrastructure provisioning and configuration.",
     impact:
-      "Cloud Engineers can standardize networks, compute, IAM and monitoring while reviewing planned changes.",
-    skills: ["Terraform", "Version control", "Plan review", "Automation"],
+      "Cloud Engineers will increasingly use automation to manage infrastructure consistently.",
+    skills: ["Terraform", "Infrastructure automation"],
     sources: [
       {
-        label: "Terraform: What is Terraform?",
+        label: "Source",
         href: "https://developer.hashicorp.com/terraform/intro",
-      },
-      {
-        label: "CNCF Technology Radar Q3 2026",
-        href: "https://www.cncf.io/reports/the-cncf-technology-radar-q3-2026/",
-      },
-    ],
-  },
-  {
-    icon: "platform",
-    title: "Platform Engineering",
-    summary:
-      "Internal platforms offer shared infrastructure and developer workflows as reusable services.",
-    impact:
-      "Cloud Engineers may build self-service foundations, standard patterns and security guardrails.",
-    skills: ["Automation", "Platform APIs", "Observability", "Developer experience"],
-    evidence:
-      "CNCF/SlashData Q3 2026: 93% of surveyed developers worked where DevOps standardization or internal platforms were used.",
-    sources: [
-      {
-        label: "CNCF Platforms White Paper",
-        href: "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
-      },
-      {
-        label: "State of Cloud Native Development Q3 2026",
-        href: "https://www.cncf.io/reports/the-state-of-cloud-native-development-q3-2026/",
       },
     ],
   },
   {
     icon: "kubernetes",
-    title: "Cloud-native & Kubernetes",
+    title: "Cloud-native Technologies",
     summary:
-      "Containers and Kubernetes support declarative deployment, scaling and recovery.",
+      "Containers and Kubernetes support the deployment and management of cloud applications.",
     impact:
-      "Cloud Engineers working with these workloads need container, cluster-networking, security and observability skills.",
-    skills: ["Containers", "Kubernetes", "Cluster networking", "Workload security"],
-    evidence:
-      "CNCF's 2026 annual survey reports 82% of container users run Kubernetes in production.",
+      "Cloud Engineers need to understand containerised workloads and their infrastructure.",
+    skills: ["Docker", "Kubernetes"],
     sources: [
       {
-        label: "CNCF Annual Cloud Native Survey",
-        href: "https://www.cncf.io/reports/the-cncf-annual-cloud-native-survey/",
-      },
-      {
-        label: "Kubernetes overview",
+        label: "Source",
         href: "https://kubernetes.io/docs/concepts/overview/",
-      },
-    ],
-  },
-  {
-    icon: "ai",
-    title: "AI-assisted cloud operations",
-    summary:
-      "Cloud assistants can help answer resource questions and investigate supported operational issues.",
-    impact:
-      "Use AI to support investigation, then verify its recommendations; DORA describes AI as amplifying existing organizational strengths and weaknesses.",
-    skills: ["Cloud fundamentals", "Observability", "Validation", "Operational judgement"],
-    sources: [
-      {
-        label: "AWS assistant user guide",
-        href: "https://docs.aws.amazon.com/assistant/latest/userguide/what-is.html",
-      },
-      {
-        label: "DORA State of AI-assisted Software Development 2025",
-        href: "https://dora.dev/research/2025/dora-report/",
-      },
-    ],
-  },
-  {
-    icon: "supply-chain",
-    title: "DevSecOps & software supply-chain security",
-    summary:
-      "NIST guidance covers integrating supply-chain security measures into CI/CD pipelines.",
-    impact:
-      "Cloud Engineers can help secure pipeline identities, dependencies, artifacts and deployment controls.",
-    skills: ["CI/CD security", "Artifact provenance", "Dependency scanning", "Secrets and identity"],
-    sources: [
-      {
-        label: "NIST SP 800-204D",
-        href: "https://csrc.nist.gov/pubs/sp/800/204/d/final",
       },
     ],
   },
@@ -113,10 +46,10 @@ export const futureProspects: FutureProspect[] = [
     icon: "zero-trust",
     title: "Zero Trust Security",
     summary:
-      "Zero Trust shifts access decisions away from network location and toward least-privilege, per-request checks.",
+      "Requires access to be verified rather than automatically trusted based on network location.",
     impact:
-      "Cloud Engineers combine identity-aware access with network controls for users, workloads and services.",
-    skills: ["IAM", "Workload identities", "Segmentation", "Per-request policy"],
+      "Cloud Engineers need to implement stronger identity and access controls.",
+    skills: ["IAM", "Least privilege", "Network segmentation"],
     sources: [
       {
         label: "CISA Zero Trust Maturity Model",

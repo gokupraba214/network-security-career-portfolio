@@ -87,55 +87,10 @@ export const portfolioReferences: PortfolioReference[] = [
     href: "https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html",
   },
   {
-    author: "Amazon Web Services",
-    date: "n.d.",
-    title: "What is the AWS assistant?",
-    website: "AWS Assistant User Guide",
-    href: "https://docs.aws.amazon.com/assistant/latest/userguide/what-is.html",
-  },
-  {
-    author: "Chandramouli, R., Kautz, F., & Torres-Arias, S.",
-    date: "2024",
-    title:
-      "Strategies for the integration of software supply chain security in DevSecOps CI/CD pipelines (NIST SP 800-204D)",
-    website: "National Institute of Standards and Technology",
-    href: "https://csrc.nist.gov/pubs/sp/800/204/d/final",
-  },
-  {
-    author: "Cloud Native Computing Foundation",
-    date: "n.d.",
-    title: "CNCF platforms white paper",
-    href: "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
-  },
-  {
-    author: "Cloud Native Computing Foundation",
-    date: "2026, January 20",
-    title: "The CNCF annual cloud native survey: The infrastructure of AI's future",
-    href: "https://www.cncf.io/reports/the-cncf-annual-cloud-native-survey/",
-  },
-  {
-    author: "Cloud Native Computing Foundation",
-    date: "2026, November 10",
-    title: "The CNCF technology radar Q3 2026",
-    href: "https://www.cncf.io/reports/the-cncf-technology-radar-q3-2026/",
-  },
-  {
-    author: "Cloud Native Computing Foundation & SlashData",
-    date: "2026, November 10",
-    title: "The state of cloud native development Q3 2026",
-    href: "https://www.cncf.io/reports/the-state-of-cloud-native-development-q3-2026/",
-  },
-  {
     author: "Cybersecurity and Infrastructure Security Agency",
     date: "2023, April 11",
     title: "Zero Trust Maturity Model (Version 2.0)",
     href: "https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model",
-  },
-  {
-    author: "DORA",
-    date: "2025",
-    title: "The state of AI-assisted software development 2025",
-    href: "https://dora.dev/research/2025/dora-report/",
   },
   {
     author: "HashiCorp",

@@ -59,10 +59,6 @@ export function AboutSection() {
           <p className="eyebrow">Professional experience</p>
           <h3>Employment timeline</h3>
         </div>
-        <p>
-          Owner-reported experience; prior IT work is not presented as cloud
-          engineering.
-        </p>
       </div>
 
       <ol className="employment-timeline">
@@ -162,7 +158,7 @@ export function AboutSection() {
             <div className="employment-achievement">
               <BadgeCheck size={19} aria-hidden="true" />
               <div>
-                <strong>T1 → T2 progression · owner-reported</strong>
+                <strong>T1 → T2 progression</strong>
                 <p>
                   Officially progressed from T1 to T2 based on performance,
                   experience and project contributions; consistently achieved

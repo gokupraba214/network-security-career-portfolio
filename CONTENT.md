@@ -70,16 +70,13 @@ Include an original conceptual secure cloud network diagram and explain that rea
 
 ## 5. Future Prospects and Emerging Developments
 
-The implemented visual section has six concise, source-linked cards:
+The implemented visual section has three concise, source-linked cards:
 
-- **Infrastructure as Code and automation:** versioned, reusable cloud configuration; relevant next skills include Terraform and reviewed changes.
-- **Platform Engineering:** reusable internal platforms and developer workflows; Cloud Engineers may contribute automation, observability and security guardrails. The cited CNCF/SlashData survey reports that 93% of surveyed developers worked where DevOps standardisation or internal platforms were used.
-- **Cloud-native technologies and Kubernetes:** declarative deployment, scaling and recovery; the cited CNCF survey reports that 82% of container users run Kubernetes in production.
-- **AI-assisted cloud operations:** assistants can support investigations, but engineers must validate recommendations; DORA discusses AI as amplifying existing organisational strengths and weaknesses.
-- **DevSecOps and software supply-chain security:** NIST SP 800-204D addresses integrating supply-chain security measures into CI/CD pipelines.
-- **Zero Trust Security:** access decisions rely on identity, least privilege and per-request checks rather than network location alone; cited CISA and NIST guidance informs the card.
+- **Infrastructure as Code & Automation:** automates cloud infrastructure provisioning and configuration. Career impact: Cloud Engineers will increasingly use automation to manage infrastructure consistently. Skills: Terraform and infrastructure automation.
+- **Cloud-native Technologies:** containers and Kubernetes support the deployment and management of cloud applications. Career impact: Cloud Engineers need to understand containerised workloads and their infrastructure. Skills: Docker and Kubernetes.
+- **Zero Trust Security:** requires access to be verified rather than automatically trusted based on network location. Career impact: Cloud Engineers need to implement stronger identity and access controls. Skills: IAM, least privilege and network segmentation.
 
-These are research-backed developments and potential skill implications, not guarantees of future job growth. The linked sources are included in the website's APA 7 bibliography.
+The linked sources are included in the website's APA 7 bibliography.
 
 ## 6. Transferable Skills and Competency Gaps
 
