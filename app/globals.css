@@ -1386,6 +1386,87 @@ button:focus-visible {
   gap: 0.9rem;
 }
 
+.skill-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.skill-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.skill-summary-meta {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.skill-summary-meta svg {
+  transition: transform 180ms ease;
+}
+
+.skill-details[open] .skill-summary-meta svg {
+  transform: rotate(180deg);
+}
+
+.proficiency-legend {
+  margin-bottom: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: rgb(13 22 33 / 72%);
+  padding: 0.75rem 0.9rem;
+}
+
+.proficiency-legend h3 {
+  margin: 0 0 0.55rem;
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+.proficiency-legend > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.proficiency-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  width: fit-content;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.24rem 0.48rem;
+  font-size: 0.66rem;
+  line-height: 1.35;
+}
+
+.proficiency-beginner {
+  border-color: rgb(223 190 112 / 38%);
+  background: rgb(223 190 112 / 7%);
+  color: #e6ce93;
+}
+
+.proficiency-intermediate {
+  border-color: rgb(111 175 221 / 38%);
+  background: rgb(111 175 221 / 7%);
+  color: #aad1ee;
+}
+
+.proficiency-professional {
+  border-color: rgb(110 217 206 / 38%);
+  background: rgb(110 217 206 / 7%);
+  color: var(--accent);
+}
+
 .transferable-strengths {
   margin-top: 1rem;
   border: 1px solid var(--line);
@@ -1435,6 +1516,10 @@ button:focus-visible {
   line-height: 1.5;
 }
 
+.skill-item > .proficiency-badge {
+  margin-top: 0.35rem;
+}
+
 .skill-provenance-list {
   display: flex;
   flex-wrap: wrap;
@@ -1471,6 +1556,12 @@ button:focus-visible {
   color: #e6ce93;
 }
 
+.status-label-priority {
+  border-color: rgb(110 217 206 / 40%);
+  background: rgb(110 217 206 / 9%);
+  color: var(--accent);
+}
+
 .competency-section {
   margin-top: 3.5rem;
 }
@@ -1498,6 +1589,23 @@ button:focus-visible {
   color: var(--muted);
   font-size: 0.84rem;
   line-height: 1.55;
+}
+
+.committed-action {
+  margin: 0 0 1rem;
+  border-left: 2px solid var(--accent);
+  padding: 0.6rem 0.8rem;
+  color: var(--muted);
+  background: rgb(110 217 206 / 5%);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+.committed-action strong {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: #cbd9e2;
+  font-size: 0.72rem;
 }
 
 .competency-grid {

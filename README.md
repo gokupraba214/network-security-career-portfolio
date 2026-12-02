@@ -27,7 +27,7 @@ Universiti Sultan Zainal Abidin (UniSZA)
 7. Personal reflection — Reflection
 8. Supporting evidence and references — Evidence & References
 
-All eight sections are implemented and accessible from the site navigation. Career-role detail disclosures and the full APA 7 bibliography are expandable. The development plan and reflection reflect the confirmed priority of Cloud Infrastructure Architecture and the owner's first committed action.
+All eight sections are implemented and accessible from the site navigation. Career-role details, skill-category details, and the full APA 7 bibliography are expandable. The development plan and reflection reflect the confirmed priority of Cloud Infrastructure Architecture and the owner's first committed action.
 
 ## Confirmed reflection focus
 

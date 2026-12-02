@@ -9,8 +9,11 @@ export type SkillExperience = {
   label: string;
 };
 
+export type SkillProficiency = "Beginner" | "Intermediate" | "Professional";
+
 export type SkillItem = {
   name: string;
+  proficiency: SkillProficiency;
   experience: SkillExperience[];
 };
 
@@ -35,14 +38,48 @@ export type CompetencyGoal = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    icon: "cloud",
-    title: "Cloud",
+    icon: "operations",
+    title: "IT Operations",
     skills: [
       {
-        name: "AWS EC2, S3, VPC, IAM and CloudWatch",
-        experience: [
-          { type: "training", label: "AWS re/Start · current learning" },
-        ],
+        name: "IT Operations",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · Nov 2021–Sep 2024" }],
+      },
+      {
+        name: "Splunk",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · workplace exposure" }],
+      },
+      {
+        name: "MES",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · workplace exposure" }],
+      },
+      {
+        name: "ServiceNow",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · workplace exposure" }],
+      },
+      {
+        name: "Remedy",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · monitored incident queues" }],
+      },
+      {
+        name: "Troubleshooting and Incident Management",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · incident investigation and service restoration" }],
+      },
+      {
+        name: "Monitoring and Log Analysis",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · monitoring cases and alerts" }],
+      },
+      {
+        name: "Service Management",
+        proficiency: "Professional",
+        experience: [{ type: "workplace", label: "Micron · enterprise IT operations" }],
       },
     ],
   },
@@ -51,31 +88,70 @@ export const skillGroups: SkillGroup[] = [
     title: "Networking",
     skills: [
       {
-        name: "DNS, DHCP and IP configuration",
-        experience: [{ type: "workplace", label: "Micron · workplace" }],
+        name: "DNS",
+        proficiency: "Intermediate",
+        experience: [{ type: "workplace", label: "Micron · practical IT support" }, { type: "training", label: "AWS re/Start · current learning" }],
       },
       {
-        name: "Networking fundamentals",
-        experience: [
-          { type: "workplace", label: "Micron · workplace" },
-          { type: "training", label: "AWS re/Start · current learning" },
-        ],
+        name: "DHCP",
+        proficiency: "Intermediate",
+        experience: [{ type: "workplace", label: "Micron · practical IT support" }, { type: "training", label: "AWS re/Start · current learning" }],
+      },
+      {
+        name: "IP Configuration",
+        proficiency: "Intermediate",
+        experience: [{ type: "workplace", label: "Micron · practical IT support" }, { type: "training", label: "AWS re/Start · current learning" }],
+      },
+      {
+        name: "Networking Fundamentals",
+        proficiency: "Beginner",
+        experience: [{ type: "workplace", label: "Micron · practical IT support" }, { type: "training", label: "AWS re/Start · current learning" }],
       },
     ],
   },
   {
-    icon: "systems",
-    title: "Systems",
+    icon: "cloud",
+    title: "Systems & Cloud",
     skills: [
       {
-        name: "Linux basics and SSH",
-        experience: [
-          { type: "training", label: "AWS re/Start · current learning" },
-        ],
+        name: "AWS EC2",
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · ongoing" }],
+      },
+      {
+        name: "AWS S3",
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · ongoing" }],
+      },
+      {
+        name: "AWS VPC",
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · ongoing" }],
+      },
+      {
+        name: "AWS IAM",
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · ongoing" }],
+      },
+      {
+        name: "AWS CloudWatch",
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · ongoing" }],
+      },
+      {
+        name: "Linux",
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · ongoing" }, { type: "training", label: "Google Cybersecurity · current learning" }],
+      },
+      {
+        name: "SSH",
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · ongoing" }],
       },
       {
         name: "Active Directory",
-        experience: [{ type: "workplace", label: "Micron · workplace" }],
+        proficiency: "Intermediate",
+        experience: [{ type: "workplace", label: "Micron · user-account support" }],
       },
     ],
   },
@@ -84,16 +160,29 @@ export const skillGroups: SkillGroup[] = [
     title: "DevOps & containers",
     skills: [
       {
-        name: "Docker, Docker Compose and Git",
-        experience: [
-          { type: "project", label: "API Testing Platform · ongoing project" },
-        ],
+        name: "Git",
+        proficiency: "Intermediate",
+        experience: [{ type: "project", label: "API Testing Platform · ongoing" }],
+      },
+      {
+        name: "GitHub",
+        proficiency: "Intermediate",
+        experience: [{ type: "project", label: "API Testing Platform · ongoing" }],
+      },
+      {
+        name: "Docker",
+        proficiency: "Intermediate",
+        experience: [{ type: "project", label: "API Testing Platform · ongoing" }],
+      },
+      {
+        name: "Docker Compose",
+        proficiency: "Intermediate",
+        experience: [{ type: "project", label: "API Testing Platform · ongoing" }],
       },
       {
         name: "GitHub Actions / CI workflow",
-        experience: [
-          { type: "project", label: "API Testing Platform · ongoing project" },
-        ],
+        proficiency: "Beginner",
+        experience: [{ type: "project", label: "API Testing Platform · learning and planned CI" }],
       },
     ],
   },
@@ -103,30 +192,53 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       {
         name: "Python",
-        experience: [
-          { type: "training", label: "AWS re/Start · current learning" },
-          { type: "project", label: "API Testing Platform · ongoing project" },
-        ],
+        proficiency: "Beginner",
+        experience: [{ type: "training", label: "AWS re/Start · current learning" }, { type: "project", label: "API Testing Platform · ongoing" }, { type: "training", label: "Google Cybersecurity · in progress" }],
       },
       {
-        name: "PHP and JavaScript",
-        experience: [{ type: "internship", label: "Bluedale · internship" }],
+        name: "HTML",
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
       },
       {
-        name: "HTML, CSS and Bootstrap",
-        experience: [{ type: "internship", label: "Bluedale · internship" }],
+        name: "CSS",
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
+      },
+      {
+        name: "JavaScript",
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
+      },
+      {
+        name: "PHP",
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
+      },
+      {
+        name: "jQuery",
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
+      },
+      {
+        name: "Bootstrap",
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
+      },
+      {
+        name: "cPanel",
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
       },
       {
         name: "TypeScript",
-        experience: [
-          { type: "project", label: "API Testing Platform · ongoing project" },
-        ],
+        proficiency: "Beginner",
+        experience: [{ type: "project", label: "API Testing Platform · ongoing" }],
       },
       {
         name: "FastAPI",
-        experience: [
-          { type: "project", label: "API Testing Platform · ongoing project" },
-        ],
+        proficiency: "Beginner",
+        experience: [{ type: "project", label: "API Testing Platform · ongoing" }],
       },
     ],
   },
@@ -136,23 +248,13 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       {
         name: "PostgreSQL",
-        experience: [
-          { type: "project", label: "API Testing Platform · ongoing project" },
-        ],
+        proficiency: "Beginner",
+        experience: [{ type: "project", label: "API Testing Platform · ongoing" }],
       },
       {
         name: "MySQL",
-        experience: [{ type: "internship", label: "Bluedale · internship" }],
-      },
-    ],
-  },
-  {
-    icon: "operations",
-    title: "IT Operations",
-    skills: [
-      {
-        name: "Incident management, monitoring and troubleshooting",
-        experience: [{ type: "workplace", label: "Micron · workplace" }],
+        proficiency: "Beginner",
+        experience: [{ type: "internship", label: "Bluedale · internship exposure" }],
       },
     ],
   },

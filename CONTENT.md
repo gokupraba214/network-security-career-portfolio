@@ -80,39 +80,38 @@ The linked sources are included in the website's APA 7 bibliography.
 
 ## 6. Transferable Skills and Competency Gaps
 
-### Technical troubleshooting and incident handling
-At Micron Technology, I worked in an enterprise IT support environment, monitored incident queues and alerts, followed troubleshooting knowledge articles, restored services where possible and escalated issues according to operational procedures. This developed my ability to investigate problems systematically and work within service processes.
+### Skills and proficiency levels
 
-### Monitoring and operational reliability
-I monitored Remedy queues and Patrol or similar alerts, supported major incident activities and helped ensure incidents were handled and closed properly.
+The Skills section uses Beginner, Intermediate and Professional labels. Beginner means fundamentals and basic tasks with guidance; Intermediate means routine work with some independence; Professional means the skill or tool was used in workplace responsibilities, not that the person is an expert or has professional Cloud Engineer experience.
 
-### Networking and identity fundamentals
-My IT support experience included DNS, DHCP, IP configuration, Active Directory and user-account management. These are useful foundations for understanding connectivity and access in cloud environments.
+**IT Operations:** Professional-level transferable workplace skills include IT operations, troubleshooting and incident management, monitoring and log analysis, service management, Remedy, ServiceNow, Splunk and MES. These reflect enterprise IT operations experience at Micron from November 2021 to September 2024. ServiceNow, Splunk and MES are recorded as workplace exposure rather than administration or engineering responsibilities.
 
-### Containerised development environments
-In my personal API Testing & Regression Platform, I use Docker Compose for a local PostgreSQL environment alongside backend and frontend development services. This provides practical exposure to containerised development workflows.
+**Networking:** DNS, DHCP and IP configuration are proposed Intermediate skills based on practical IT support at Micron and AWS re/Start. Networking Fundamentals remains Beginner while cloud networking concepts are developing.
 
-### Independent learning
-I am continuing structured learning through AWS re/Start and the Google Cybersecurity Professional Certificate.
+**Systems and Cloud:** AWS EC2, S3, VPC, IAM and CloudWatch are Beginner-level ongoing AWS re/Start learning. Linux and SSH are Beginner; Active Directory is Intermediate from Micron workplace experience. AWS re/Start remains ongoing.
 
-### Teamwork and collaboration
-During my Bluedale internship, I worked with one other developer in a two-person team on a tourism-guide web application.
+**Programming and Web Development:** HTML, CSS, JavaScript, PHP, jQuery, Bootstrap and cPanel are Beginner-level previous internship exposure. Python and TypeScript are Beginner; FastAPI is Beginner and is currently practised in the ongoing API Testing & Regression Platform. The project remains ongoing and has not been described as a completed production system.
 
-### Professional progression
-At Micron, I officially progressed from T1 to T2 based on performance, experience and project contributions. I consistently achieved assigned KPIs and was approaching T3 progression before resigning. T3 was not attained; no certificate or formal award was issued.
+**Databases:** MySQL is Beginner from Bluedale internship exposure. PostgreSQL is Beginner from the ongoing API Testing Platform.
+
+**DevOps and Containers:** Git and GitHub are Intermediate; Docker and Docker Compose are Intermediate; GitHub Actions / CI workflow is Beginner and should not imply that CI is complete. The ongoing API project and README status distinguish existing practice from planned work.
+
+### Transferable strengths
+
+The existing strengths remain: troubleshooting and log analysis; development environment setup; independent learning; and teamwork and knowledge sharing.
 
 ### Confirmed competency gaps and future goals
 
 These are areas for future development, not existing proficiencies:
 - Advanced Linux Administration
-- **Cloud Infrastructure Architecture — confirmed highest-priority gap**
+- **Cloud Infrastructure Architecture — highest-priority competency gap**
 - Cloud Networking
 - Cloud Security
 - CI/CD Implementation
 - Terraform / Infrastructure as Code
 - Kubernetes
 
-The website's visual Skills matrix distinguishes workplace, internship, personal-project and current-training experience. Each gap is paired with a practical activity and expected evidence.
+Each gap retains a practical activity and expected evidence. The first committed action remains: "Complete an AWS VPC networking and security lab after my major academic commitments, then document the architecture and configurations."
 
 ## 7. Personal Career Development Plan
 

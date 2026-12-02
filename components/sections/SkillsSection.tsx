@@ -35,9 +35,24 @@ export function SkillsSection() {
         <p className="eyebrow">05 / Skills and competency gaps</p>
         <h2 id="skills-title">Skills &amp; Competency Gaps</h2>
         <p>
-          Experience labels show where I learned or practised each skill;
-          development goals are listed separately.
+          Proficiency labels distinguish my current ability from the experience
+          source, while development goals are listed separately.
         </p>
+      </div>
+
+      <div className="proficiency-legend" aria-label="Proficiency level legend">
+        <h3>Skills and proficiency levels</h3>
+        <div>
+          <span className="proficiency-badge proficiency-beginner">
+            <strong>Beginner</strong> fundamentals and guided basic tasks
+          </span>
+          <span className="proficiency-badge proficiency-intermediate">
+            <strong>Intermediate</strong> routine tasks with some independence
+          </span>
+          <span className="proficiency-badge proficiency-professional">
+            <strong>Professional</strong> used in workplace responsibilities
+          </span>
+        </div>
       </div>
 
       <div className="skill-grid">
@@ -45,17 +60,28 @@ export function SkillsSection() {
           const Icon = skillIcons[group.icon];
 
           return (
-            <article className="skill-card" key={group.title}>
-              <div className="skill-card-heading">
-                <span className="skill-icon" aria-hidden="true">
-                  <Icon size={20} />
+            <details className="skill-card skill-details" key={group.title}>
+              <summary>
+                <div className="skill-card-heading">
+                  <span className="skill-icon" aria-hidden="true">
+                    <Icon size={20} />
+                  </span>
+                  <h3>{group.title}</h3>
+                </div>
+                <span className="skill-summary-meta">
+                  <span>{group.skills.length} skills</span>
+                  <ChevronDown size={17} aria-hidden="true" />
                 </span>
-                <h3>{group.title}</h3>
-              </div>
+              </summary>
               <ul className="skill-items">
                 {group.skills.map((skill) => (
                   <li className="skill-item" key={skill.name}>
                     <strong>{skill.name}</strong>
+                    <span
+                      className={`proficiency-badge proficiency-${skill.proficiency.toLowerCase()}`}
+                    >
+                      {skill.proficiency}
+                    </span>
                     <div className="skill-provenance-list">
                       {skill.experience.map((experience) => (
                         <span
@@ -69,13 +95,13 @@ export function SkillsSection() {
                   </li>
                 ))}
               </ul>
-            </article>
+            </details>
           );
         })}
       </div>
 
       <div className="transferable-strengths">
-        <h3>Transferable strengths</h3>
+        <h3>Transferable Strengths</h3>
         <ul>
           {transferableStrengths.map((strength) => (
             <li key={strength}>{strength}</li>
@@ -90,11 +116,21 @@ export function SkillsSection() {
             <h3>Competency gaps to develop</h3>
           </div>
         </div>
+        <p className="committed-action">
+          <strong>First committed action</strong>
+          “Complete an AWS VPC networking and security lab after my major
+          academic commitments, then document the architecture and
+          configurations.”
+        </p>
 
         <div className="competency-grid">
           {competencyGoals.map((goal) => (
             <article className="competency-card" key={goal.title}>
-              <span className="status-label">Future goal</span>
+              {goal.title === "Cloud Infrastructure Architecture" ? (
+                <span className="status-label status-label-priority">Highest priority</span>
+              ) : (
+                <span className="status-label">Future goal</span>
+              )}
               <h4>{goal.title}</h4>
               <details className="competency-details">
                 <summary>
