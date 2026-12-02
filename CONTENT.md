@@ -38,9 +38,9 @@ Interests:
 
 The implemented section presents three compact cards with role details available through expandable disclosures:
 
-- **Cloud Engineer — Initial career goal:** provisions, configures, monitors and troubleshoots cloud resources; its security responsibilities include segmentation, secure configuration, patching, encryption, logging and incident telemetry.
-- **DevOps Engineer — Long-term career goal:** automates build, test and deployment workflows; its security responsibilities include protecting pipeline identities, credentials, source code and artifacts and integrating security checks.
-- **Cloud Security Engineer — Related alternative:** reviews cloud architecture and improves identity, network, data and workload controls, detection and incident readiness.
+- **Cloud Engineer — Initial career goal:** provisions and operates cloud resources, securing VPC/subnet segmentation, security groups and network ACLs, routes and administrative access, and traffic monitoring/logging.
+- **DevOps Engineer — Long-term career goal:** automates build, test and deployment workflows, securing CI/CD pipelines, credentials and secrets, repository and deployment-workflow permissions, and dependency/container-image checks.
+- **Cloud Security Engineer — Related alternative:** protects cloud architecture and configuration through identity/access controls, network protection and encryption, security monitoring, threat detection and incident response.
 
 Each pathway also includes technical and professional skills, qualifications/certification examples, possible industries and a non-guaranteed career progression. Employer requirements vary. Sources are linked from the relevant role cards and included in the website bibliography.
 

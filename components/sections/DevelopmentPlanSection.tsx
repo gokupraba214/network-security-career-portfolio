@@ -9,7 +9,7 @@ export function DevelopmentPlanSection() {
       aria-labelledby="development-plan-title"
     >
       <div className="section-heading">
-        <p className="eyebrow">06 / Assignment section</p>
+        <p className="eyebrow">06 / Career development</p>
         <h2 id="development-plan-title">My Personal Career Development Plan</h2>
         <p>
           A staged plan for developing seven identified competency gaps, paced

@@ -59,6 +59,14 @@ export function CareerPathsSection() {
                 <div className="career-detail-grid">
                   <section className="career-detail">
                     <h4>
+                      <ShieldCheck size={16} aria-hidden="true" />
+                      Security relevance
+                    </h4>
+                    <p>{pathway.securityRelevance}</p>
+                  </section>
+
+                  <section className="career-detail">
+                    <h4>
                       <ListChecks size={16} aria-hidden="true" />
                       Main responsibilities
                     </h4>

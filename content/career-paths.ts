@@ -8,6 +8,7 @@ export type CareerPathway = {
   title: string;
   direction: string;
   purpose: string;
+  securityRelevance: string;
   responsibilities: string[];
   technicalSkills: string[];
   professionalSkills: string[];
@@ -23,6 +24,8 @@ export const careerPathways: CareerPathway[] = [
     title: "Cloud Engineer",
     direction: "Initial career goal",
     purpose: "Builds and manages cloud infrastructure, networks, servers and services.",
+    securityRelevance:
+      "Designs VPCs, subnets and network segmentation; configures security groups and network ACLs; maintains secure routes and administrative access; monitors and logs network traffic.",
     responsibilities: [
       "Provision, configure, monitor and troubleshoot cloud resources.",
       "Design VPCs, subnets, routes and service connectivity.",
@@ -73,6 +76,8 @@ export const careerPathways: CareerPathway[] = [
     direction: "Long-term career goal",
     purpose:
       "Automates software delivery and integrates security into development and deployment workflows.",
+    securityRelevance:
+      "Secures CI/CD pipelines, protects credentials and secrets, manages repository and deployment-workflow permissions, and checks dependencies and container images for vulnerabilities.",
     responsibilities: [
       "Build CI/CD workflows for builds, tests, releases and deployments.",
       "Automate infrastructure and operations with code and version control.",
@@ -122,6 +127,8 @@ export const careerPathways: CareerPathway[] = [
     title: "Cloud Security Engineer",
     direction: "Related alternative",
     purpose: "Protects cloud infrastructure, applications and data.",
+    securityRelevance:
+      "Designs secure cloud architecture and configuration, enforces identity and access controls, protects networks and data with encryption, and supports monitoring, threat detection and incident response.",
     responsibilities: [
       "Review cloud architecture and configuration for risks and control gaps.",
       "Design guardrails for identity, network access, data and workloads.",

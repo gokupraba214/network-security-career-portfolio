@@ -11,7 +11,7 @@ export function ReflectionSection() {
       aria-labelledby="reflection-title"
     >
       <div className="section-heading">
-        <p className="eyebrow">07 / Assignment section</p>
+        <p className="eyebrow">07 / Personal reflection</p>
         <h2 id="reflection-title">Personal Reflection</h2>
         <p>
           A first-person reflection grounded in my work, current learning and
