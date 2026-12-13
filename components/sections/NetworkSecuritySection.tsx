@@ -36,7 +36,7 @@ function CloudNetworkDiagram() {
             refY="5"
             orient="auto"
           >
-            <path d="M0 0 L10 5 L0 10 Z" fill="#6ed9ce" />
+            <path d="M0 0 L10 5 L0 10 Z" fill="var(--accent)" />
           </marker>
           <marker
             id="network-arrow-muted"
@@ -46,7 +46,7 @@ function CloudNetworkDiagram() {
             refY="5"
             orient="auto"
           >
-            <path d="M0 0 L10 5 L0 10 Z" fill="#7f93a3" />
+            <path d="M0 0 L10 5 L0 10 Z" fill="var(--muted)" />
           </marker>
         </defs>
         <rect
@@ -55,8 +55,8 @@ function CloudNetworkDiagram() {
           width="780"
           height="438"
           rx="18"
-          fill="#101a22"
-          stroke="#6ed9ce"
+          fill="var(--surface)"
+          stroke="var(--accent)"
           strokeWidth="2"
           strokeDasharray="9 7"
         />

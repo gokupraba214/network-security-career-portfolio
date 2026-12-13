@@ -2,12 +2,17 @@
 
 :root {
   color-scheme: dark;
-  --background: #0c1117;
-  --surface: #121b24;
-  --foreground: #e8eef4;
-  --muted: #9cabb9;
-  --accent: #6ed9ce;
-  --line: #263642;
+  --background: #071426;
+  --background-rgb: 7 20 38;
+  --surface: #10243a;
+  --surface-raised: #142b44;
+  --foreground: #f4f7fb;
+  --muted: #aab8c8;
+  --accent: #f5aa1c;
+  --accent-hover: #ffc247;
+  --accent-rgb: 245 170 28;
+  --line: #29415a;
+  --line-rgb: 41 65 90;
 }
 
 * {
@@ -48,7 +53,7 @@ button:focus-visible {
   transform: translateY(-180%);
   border-radius: 0.5rem;
   background: var(--accent);
-  color: #071311;
+  color: var(--background);
   padding: 0.7rem 1rem;
   font-weight: 700;
 }
@@ -61,8 +66,8 @@ button:focus-visible {
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 1px solid rgb(158 183 197 / 12%);
-  background: rgb(12 17 23 / 92%);
+  border-bottom: 1px solid rgb(var(--line-rgb) / 55%);
+  background: rgb(var(--background-rgb) / 92%);
   backdrop-filter: blur(14px);
 }
 
@@ -123,8 +128,8 @@ button:focus-visible {
 }
 
 .site-nav a[aria-current="location"] {
-  border-color: rgb(110 217 206 / 20%);
-  background: rgb(110 217 206 / 9%);
+  border-color: rgb(var(--accent-rgb) / 20%);
+  background: rgb(var(--accent-rgb) / 9%);
   color: var(--accent);
 }
 
@@ -172,7 +177,7 @@ button:focus-visible {
   overflow: hidden;
   border-bottom: 1px solid var(--line);
   background:
-    radial-gradient(ellipse at 82% 35%, rgb(48 127 129 / 16%), transparent 36%),
+    radial-gradient(ellipse at 82% 35%, rgb(var(--line-rgb) / 22%), transparent 36%),
     var(--background);
 }
 
@@ -203,7 +208,7 @@ button:focus-visible {
 
 .hero-title {
   margin: 1.2rem 0 0;
-  color: #c6d4de;
+  color: var(--muted);
   font-size: clamp(1.05rem, 2vw, 1.3rem);
 }
 
@@ -244,11 +249,11 @@ button:focus-visible {
 .button-primary {
   border-color: var(--accent);
   background: var(--accent);
-  color: #071311;
+  color: var(--background);
 }
 
 .button-primary:hover {
-  background: #8be6dc;
+  background: var(--accent-hover);
 }
 
 .button-secondary:hover {
@@ -261,10 +266,10 @@ button:focus-visible {
   width: 100%;
   aspect-ratio: 1;
   overflow: hidden;
-  border: 1px solid rgb(110 217 206 / 45%);
+  border: 1px solid rgb(var(--accent-rgb) / 45%);
   border-radius: 1.5rem;
-  background: #e8edf0;
-  box-shadow: 1.5rem 1.5rem 0 -1.35rem rgb(110 217 206 / 24%);
+  background: var(--surface);
+  box-shadow: 1.5rem 1.5rem 0 -1.35rem rgb(var(--accent-rgb) / 16%);
 }
 
 .portrait-frame img {
@@ -339,9 +344,9 @@ button:focus-visible {
 .status-label {
   display: inline-flex;
   align-items: center;
-  border: 1px solid rgb(110 217 206 / 28%);
+  border: 1px solid rgb(var(--accent-rgb) / 28%);
   border-radius: 999px;
-  background: rgb(110 217 206 / 8%);
+  background: rgb(var(--accent-rgb) / 8%);
   color: var(--accent);
   font-size: 0.78rem;
   font-weight: 700;
@@ -441,9 +446,9 @@ button:focus-visible {
   height: 2.8rem;
   flex: 0 0 auto;
   place-items: center;
-  border: 1px solid rgb(110 217 206 / 28%);
+  border: 1px solid rgb(var(--accent-rgb) / 28%);
   border-radius: 0.7rem;
-  background: rgb(110 217 206 / 8%);
+  background: rgb(var(--accent-rgb) / 8%);
   color: var(--accent);
 }
 
@@ -492,7 +497,7 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.35rem 0.65rem;
-  color: #c4d2dc;
+  color: var(--muted);
   font-size: 0.78rem;
 }
 
@@ -501,9 +506,9 @@ button:focus-visible {
   align-items: flex-start;
   gap: 0.75rem;
   margin-top: 1.2rem;
-  border: 1px solid rgb(110 217 206 / 30%);
+  border: 1px solid rgb(var(--accent-rgb) / 30%);
   border-radius: 0.7rem;
-  background: rgb(110 217 206 / 5%);
+  background: rgb(var(--accent-rgb) / 5%);
   padding: 0.9rem 1rem;
   color: var(--accent);
 }
@@ -526,7 +531,7 @@ button:focus-visible {
 
 .evidence-section {
   border-top: 1px solid var(--line);
-  background: #0f161d;
+  background: var(--background);
 }
 
 .evidence-group + .evidence-group {
@@ -572,7 +577,7 @@ button:focus-visible {
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
-  background: #18232c;
+  background: var(--surface-raised);
 }
 
 .evidence-image img {
@@ -658,7 +663,7 @@ button:focus-visible {
 }
 
 .evidence-preview-dialog::backdrop {
-  background: rgb(3 8 12 / 82%);
+  background: rgb(var(--background-rgb) / 82%);
   backdrop-filter: blur(5px);
 }
 
@@ -723,9 +728,9 @@ button:focus-visible {
 .selected-career-label {
   width: fit-content;
   margin: 0.9rem 0 0;
-  border: 1px solid rgb(110 217 206 / 28%);
+  border: 1px solid rgb(var(--accent-rgb) / 28%);
   border-radius: 999px;
-  background: rgb(110 217 206 / 8%);
+  background: rgb(var(--accent-rgb) / 8%);
   color: var(--accent);
   font-size: 0.88rem;
   font-weight: 700;
@@ -879,7 +884,7 @@ button:focus-visible {
 .training-card-image {
   position: relative;
   min-height: 15rem;
-  background: #18232c;
+  background: var(--surface-raised);
 }
 
 .training-card-image img {
@@ -912,9 +917,9 @@ button:focus-visible {
   display: grid;
   flex: 0 0 auto;
   place-items: center;
-  border: 1px solid rgb(110 217 206 / 30%);
+  border: 1px solid rgb(var(--accent-rgb) / 30%);
   border-radius: 0.7rem;
-  background: rgb(110 217 206 / 8%);
+  background: rgb(var(--accent-rgb) / 8%);
   color: var(--accent);
 }
 
@@ -978,7 +983,7 @@ button:focus-visible {
 .career-purpose {
   min-height: 3.2rem;
   margin: 0.85rem 0 0;
-  color: #bdcbd5;
+  color: var(--muted);
   font-size: 0.86rem;
   line-height: 1.55;
 }
@@ -1077,7 +1082,7 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.3rem 0.5rem;
-  color: #c4d2dc;
+  color: var(--muted);
   font-size: 0.72rem;
   line-height: 1.4;
 }
@@ -1120,7 +1125,7 @@ button:focus-visible {
   overflow-y: hidden;
   border: 1px solid var(--line);
   border-radius: 1rem;
-  background: #0a1015;
+  background: var(--background);
   box-shadow: 0 1rem 3rem rgb(0 0 0 / 18%);
 }
 
@@ -1132,31 +1137,31 @@ button:focus-visible {
 }
 
 .diagram-label {
-  fill: #e8eef4;
+  fill: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   font-weight: 700;
 }
 
 .diagram-vpc-label {
-  fill: #8be6dc;
+  fill: var(--accent-hover);
   font-size: 18px;
 }
 
 .diagram-small {
-  fill: #afbdc8;
+  fill: var(--muted);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 12px;
 }
 
 .diagram-node {
-  fill: #17232d;
-  stroke: #516371;
+  fill: var(--surface-raised);
+  stroke: var(--line);
   stroke-width: 1.5;
 }
 
 .diagram-node-accent {
-  stroke: #6ed9ce;
+  stroke: var(--accent);
 }
 
 .diagram-subnet {
@@ -1164,27 +1169,27 @@ button:focus-visible {
 }
 
 .diagram-public {
-  fill: rgb(110 217 206 / 5%);
-  stroke: #438d86;
+  fill: rgb(var(--accent-rgb) / 5%);
+  stroke: rgb(var(--accent-rgb) / 45%);
 }
 
 .diagram-private {
-  fill: rgb(84 154 211 / 5%);
-  stroke: #477a9c;
+  fill: rgb(var(--line-rgb) / 15%);
+  stroke: var(--line);
 }
 
 .diagram-isolated {
-  fill: rgb(173 140 218 / 5%);
-  stroke: #7d679d;
+  fill: rgb(var(--background-rgb) / 25%);
+  stroke: var(--line);
 }
 
 .diagram-arrow {
-  stroke: #6ed9ce;
+  stroke: var(--accent);
   stroke-width: 2;
 }
 
 .diagram-arrow-muted {
-  stroke: #7f93a3;
+  stroke: var(--muted);
   stroke-width: 1.5;
   stroke-dasharray: 6 5;
 }
@@ -1236,7 +1241,7 @@ button:focus-visible {
 }
 
 .network-control-iam {
-  border-color: rgb(110 217 206 / 30%);
+  border-color: rgb(var(--accent-rgb) / 30%);
 }
 
 .network-sources {
@@ -1300,9 +1305,9 @@ button:focus-visible {
   height: 2.5rem;
   flex: 0 0 auto;
   place-items: center;
-  border: 1px solid rgb(110 217 206 / 28%);
+  border: 1px solid rgb(var(--accent-rgb) / 28%);
   border-radius: 0.7rem;
-  background: rgb(110 217 206 / 8%);
+  background: rgb(var(--accent-rgb) / 8%);
   color: var(--accent);
 }
 
@@ -1360,7 +1365,7 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.3rem 0.5rem;
-  color: #c4d2dc;
+  color: var(--muted);
   font-size: 0.72rem;
 }
 
@@ -1422,7 +1427,7 @@ button:focus-visible {
   margin-bottom: 1rem;
   border: 1px solid var(--line);
   border-radius: 0.8rem;
-  background: rgb(13 22 33 / 72%);
+  background: rgb(var(--background-rgb) / 72%);
   padding: 0.75rem 0.9rem;
 }
 
@@ -1451,20 +1456,20 @@ button:focus-visible {
 }
 
 .proficiency-beginner {
-  border-color: rgb(223 190 112 / 38%);
-  background: rgb(223 190 112 / 7%);
-  color: #e6ce93;
+  border-color: rgb(var(--accent-rgb) / 38%);
+  background: rgb(var(--accent-rgb) / 7%);
+  color: var(--accent-hover);
 }
 
 .proficiency-intermediate {
-  border-color: rgb(111 175 221 / 38%);
-  background: rgb(111 175 221 / 7%);
-  color: #aad1ee;
+  border-color: rgb(var(--line-rgb) / 65%);
+  background: rgb(var(--line-rgb) / 22%);
+  color: var(--muted);
 }
 
 .proficiency-professional {
-  border-color: rgb(110 217 206 / 38%);
-  background: rgb(110 217 206 / 7%);
+  border-color: rgb(var(--accent-rgb) / 38%);
+  background: rgb(var(--accent-rgb) / 7%);
   color: var(--accent);
 }
 
@@ -1496,7 +1501,7 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.32rem 0.58rem;
-  color: #cbd9e2;
+  color: var(--muted);
   font-size: 0.72rem;
   line-height: 1.4;
 }
@@ -1538,28 +1543,28 @@ button:focus-visible {
 }
 
 .skill-provenance-workplace {
-  border-color: rgb(111 175 221 / 35%);
-  color: #aad1ee;
+  border-color: rgb(var(--line-rgb) / 65%);
+  color: var(--muted);
 }
 
 .skill-provenance-internship {
-  border-color: rgb(188 154 232 / 35%);
-  color: #d3b6f0;
+  border-color: rgb(var(--line-rgb) / 65%);
+  color: var(--muted);
 }
 
 .skill-provenance-project {
-  border-color: rgb(110 217 206 / 35%);
+  border-color: rgb(var(--accent-rgb) / 35%);
   color: var(--accent);
 }
 
 .skill-provenance-training {
-  border-color: rgb(223 190 112 / 35%);
-  color: #e6ce93;
+  border-color: rgb(var(--accent-rgb) / 35%);
+  color: var(--accent-hover);
 }
 
 .status-label-priority {
-  border-color: rgb(110 217 206 / 40%);
-  background: rgb(110 217 206 / 9%);
+  border-color: rgb(var(--accent-rgb) / 40%);
+  background: rgb(var(--accent-rgb) / 9%);
   color: var(--accent);
 }
 
@@ -1597,7 +1602,7 @@ button:focus-visible {
   border-left: 2px solid var(--accent);
   padding: 0.6rem 0.8rem;
   color: var(--muted);
-  background: rgb(110 217 206 / 5%);
+  background: rgb(var(--accent-rgb) / 5%);
   font-size: 0.78rem;
   line-height: 1.55;
 }
@@ -1605,7 +1610,7 @@ button:focus-visible {
 .committed-action strong {
   display: block;
   margin-bottom: 0.15rem;
-  color: #cbd9e2;
+  color: var(--muted);
   font-size: 0.72rem;
 }
 
@@ -1672,7 +1677,7 @@ button:focus-visible {
 .competency-card p strong {
   display: block;
   margin-bottom: 0.12rem;
-  color: #cbd9e2;
+  color: var(--muted);
   font-size: 0.75rem;
 }
 
@@ -1740,7 +1745,7 @@ button:focus-visible {
   width: 2.4rem;
   height: 2.4rem;
   place-items: center;
-  border: 1px solid rgb(110 217 206 / 50%);
+  border: 1px solid rgb(var(--accent-rgb) / 50%);
   border-radius: 50%;
   background: var(--background);
   color: var(--accent);
@@ -1778,7 +1783,7 @@ button:focus-visible {
 
 .development-timeframe {
   flex: 0 0 auto;
-  border: 1px solid rgb(110 217 206 / 28%);
+  border: 1px solid rgb(var(--accent-rgb) / 28%);
   border-radius: 999px;
   padding: 0.35rem 0.6rem;
   color: var(--accent);
@@ -1825,7 +1830,7 @@ button:focus-visible {
 
 .development-priority-label {
   flex: 0 0 auto;
-  border: 1px solid rgb(110 217 206 / 35%);
+  border: 1px solid rgb(var(--accent-rgb) / 35%);
   border-radius: 999px;
   padding: 0.25rem 0.45rem;
   color: var(--accent);
@@ -1851,7 +1856,7 @@ button:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 0.55rem;
-  color: #cbd9e2;
+  color: var(--muted);
   cursor: pointer;
   font-size: 0.72rem;
   font-weight: 600;
@@ -1881,7 +1886,7 @@ button:focus-visible {
 
 .development-goal-info dt {
   margin-bottom: 0.22rem;
-  color: #cbd9e2;
+  color: var(--muted);
   font-size: 0.68rem;
   font-weight: 700;
 }
@@ -2064,7 +2069,7 @@ html.has-scroll-reveal [data-reveal="visible"] {
     .market-evidence-card,
     .reflection-highlight
   ):focus-within {
-  border-color: rgb(110 217 206 / 48%);
+  border-color: rgb(var(--accent-rgb) / 48%);
 }
 
 html.has-scroll-reveal main > section article[data-reveal="visible"]:hover,
@@ -2126,7 +2131,7 @@ html.has-scroll-reveal
   .development-stage:hover .development-stage-marker,
   .development-stage:focus-within .development-stage-marker {
     border-color: var(--accent);
-    box-shadow: 0 0 0 0.25rem rgb(110 217 206 / 10%);
+    box-shadow: 0 0 0 0.25rem rgb(var(--accent-rgb) / 10%);
     transform: scale(1.06);
   }
 
@@ -2178,7 +2183,7 @@ html.has-scroll-reveal
   }
 
   .site-nav a[aria-current="location"] {
-    background: rgb(110 217 206 / 8%);
+    background: rgb(var(--accent-rgb) / 8%);
   }
 
   html.has-client-navigation .site-nav:not(.is-open) {
