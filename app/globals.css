@@ -2,17 +2,18 @@
 
 :root {
   color-scheme: dark;
-  --background: #071426;
-  --background-rgb: 7 20 38;
-  --surface: #10243a;
-  --surface-raised: #142b44;
+  --background: #0b1d33;
+  --background-rgb: 11 29 51;
+  --section-background: #102a46;
+  --surface: #142f4d;
+  --surface-raised: #1b3b5c;
   --foreground: #f4f7fb;
-  --muted: #aab8c8;
+  --muted: #b8c7d8;
   --accent: #f5aa1c;
   --accent-hover: #ffc247;
   --accent-rgb: 245 170 28;
-  --line: #29415a;
-  --line-rgb: 41 65 90;
+  --line: #35516d;
+  --line-rgb: 53 81 109;
 }
 
 * {
@@ -141,7 +142,7 @@ button:focus-visible {
   gap: 0.55rem;
   border: 1px solid var(--line);
   border-radius: 0.55rem;
-  background: var(--surface);
+  background: var(--surface-raised);
   color: var(--foreground);
   padding: 0.55rem 0.75rem;
   font: inherit;
@@ -176,9 +177,11 @@ button:focus-visible {
 .hero {
   overflow: hidden;
   border-bottom: 1px solid var(--line);
-  background:
-    radial-gradient(ellipse at 82% 35%, rgb(var(--line-rgb) / 22%), transparent 36%),
-    var(--background);
+  background: linear-gradient(
+    115deg,
+    var(--background),
+    var(--section-background)
+  );
 }
 
 .hero-inner {
@@ -531,7 +534,7 @@ button:focus-visible {
 
 .evidence-section {
   border-top: 1px solid var(--line);
-  background: var(--background);
+  background: var(--section-background);
 }
 
 .evidence-group + .evidence-group {
@@ -910,6 +913,7 @@ button:focus-visible {
 
 .career-section {
   border-top: 1px solid var(--line);
+  background: var(--section-background);
 }
 
 .career-role-icon,
@@ -991,6 +995,7 @@ button:focus-visible {
 .career-details {
   margin-top: 0.85rem;
   border-top: 1px solid var(--line);
+  background: var(--surface-raised);
 }
 
 .career-details summary,
@@ -1111,6 +1116,7 @@ button:focus-visible {
 
 .network-section {
   border-top: 1px solid var(--line);
+  background: var(--background);
 }
 
 .planned-card {
@@ -1125,7 +1131,7 @@ button:focus-visible {
   overflow-y: hidden;
   border: 1px solid var(--line);
   border-radius: 1rem;
-  background: var(--background);
+  background: var(--surface);
   box-shadow: 0 1rem 3rem rgb(0 0 0 / 18%);
 }
 
@@ -1247,6 +1253,7 @@ button:focus-visible {
 .network-sources {
   margin-top: 1.25rem;
   border-top: 1px solid var(--line);
+  background: var(--surface-raised);
   padding-top: 0.8rem;
 }
 
@@ -1273,6 +1280,14 @@ button:focus-visible {
 .future-section,
 .skills-section {
   border-top: 1px solid var(--line);
+}
+
+.future-section {
+  background: var(--section-background);
+}
+
+.skills-section {
+  background: var(--background);
 }
 
 .future-grid {
@@ -1427,7 +1442,7 @@ button:focus-visible {
   margin-bottom: 1rem;
   border: 1px solid var(--line);
   border-radius: 0.8rem;
-  background: rgb(var(--background-rgb) / 72%);
+  background: var(--surface-raised);
   padding: 0.75rem 0.9rem;
 }
 
@@ -1634,6 +1649,7 @@ button:focus-visible {
 .competency-details {
   margin-top: 0.65rem;
   border-top: 1px solid var(--line);
+  background: var(--surface-raised);
   padding-top: 0.6rem;
 }
 
@@ -1713,6 +1729,14 @@ button:focus-visible {
 .development-section,
 .reflection-section {
   border-top: 1px solid var(--line);
+}
+
+.development-section {
+  background: var(--section-background);
+}
+
+.reflection-section {
+  background: var(--background);
 }
 
 .development-timeline {
@@ -1809,6 +1833,7 @@ button:focus-visible {
   min-width: 0;
   border: 1px solid var(--line);
   border-radius: 0.7rem;
+  background: var(--surface-raised);
   padding: 0.9rem;
 }
 
@@ -1848,6 +1873,7 @@ button:focus-visible {
 .development-goal-details {
   margin: 0.7rem 0 0;
   border-top: 1px solid var(--line);
+  background: var(--surface-raised);
   padding-top: 0.6rem;
 }
 
