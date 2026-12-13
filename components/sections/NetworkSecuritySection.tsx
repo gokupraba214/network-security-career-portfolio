@@ -310,91 +310,93 @@ function CloudNetworkDiagram() {
 export function NetworkSecuritySection() {
   return (
     <section
-      className="section-shell network-section"
+      className="network-section"
       id="network-security"
       aria-labelledby="network-security-title"
     >
-      <div className="section-heading">
-        <p className="eyebrow">03 / Network security</p>
-        <h2 id="network-security-title">Network Security</h2>
-        <p className="selected-career-label">
-          Selected career: Cloud Engineer.
-        </p>
+      <div className="section-shell">
+        <div className="section-heading">
+          <p className="eyebrow">03 / Network security</p>
+          <h2 id="network-security-title">Network Security</h2>
+          <p className="selected-career-label">
+            Selected career: Cloud Engineer.
+          </p>
+        </div>
+
+        <CloudNetworkDiagram />
+
+        <div className="network-control-grid">
+          <article className="network-control-card">
+            <div className="network-control-heading">
+              <span className="network-control-icon" aria-hidden="true">
+                <Layers size={21} />
+              </span>
+              <h3>Network segmentation</h3>
+            </div>
+            <p>
+              A VPC and its subnets separate workload tiers; route tables direct
+              traffic but do not filter it.
+            </p>
+          </article>
+
+          <article className="network-control-card">
+            <div className="network-control-heading">
+              <span className="network-control-icon" aria-hidden="true">
+                <ShieldCheck size={21} />
+              </span>
+              <h3>Traffic protection</h3>
+            </div>
+            <p>
+              Security groups are stateful, resource-level allow controls; network
+              ACLs use ordered, stateless subnet-level allow/deny rules. TLS
+              encrypts data in transit.
+            </p>
+          </article>
+
+          <article className="network-control-card network-control-iam">
+            <div className="network-control-heading">
+              <span className="network-control-icon" aria-hidden="true">
+                <KeyRound size={21} />
+              </span>
+              <h3>Identity and access</h3>
+            </div>
+            <p>
+              IAM governs identities and AWS actions, not network reachability.
+              Pair least-privilege IAM with routes, security groups and network
+              ACLs; Session Manager can avoid public admin ports.
+            </p>
+          </article>
+
+          <article className="network-control-card">
+            <div className="network-control-heading">
+              <span className="network-control-icon" aria-hidden="true">
+                <Activity size={21} />
+              </span>
+              <h3>Monitoring</h3>
+            </div>
+            <p>
+              VPC Flow Logs record network-interface traffic. Combine logs and
+              alerts to investigate, contain exposure and restore service.
+            </p>
+          </article>
+        </div>
+
+        <details className="network-sources">
+          <summary>
+            Research sources
+            <ChevronDown size={17} aria-hidden="true" />
+          </summary>
+          <ul>
+            {networkSecuritySources.map((source) => (
+              <li key={source.href}>
+                <a href={source.href} target="_blank" rel="noreferrer">
+                  {source.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
       </div>
-
-      <CloudNetworkDiagram />
-
-      <div className="network-control-grid">
-        <article className="network-control-card">
-          <div className="network-control-heading">
-            <span className="network-control-icon" aria-hidden="true">
-              <Layers size={21} />
-            </span>
-            <h3>Network segmentation</h3>
-          </div>
-          <p>
-            A VPC and its subnets separate workload tiers; route tables direct
-            traffic but do not filter it.
-          </p>
-        </article>
-
-        <article className="network-control-card">
-          <div className="network-control-heading">
-            <span className="network-control-icon" aria-hidden="true">
-              <ShieldCheck size={21} />
-            </span>
-            <h3>Traffic protection</h3>
-          </div>
-          <p>
-            Security groups are stateful, resource-level allow controls; network
-            ACLs use ordered, stateless subnet-level allow/deny rules. TLS
-            encrypts data in transit.
-          </p>
-        </article>
-
-        <article className="network-control-card network-control-iam">
-          <div className="network-control-heading">
-            <span className="network-control-icon" aria-hidden="true">
-              <KeyRound size={21} />
-            </span>
-            <h3>Identity and access</h3>
-          </div>
-          <p>
-            IAM governs identities and AWS actions, not network reachability.
-            Pair least-privilege IAM with routes, security groups and network
-            ACLs; Session Manager can avoid public admin ports.
-          </p>
-        </article>
-
-        <article className="network-control-card">
-          <div className="network-control-heading">
-            <span className="network-control-icon" aria-hidden="true">
-              <Activity size={21} />
-            </span>
-            <h3>Monitoring</h3>
-          </div>
-          <p>
-            VPC Flow Logs record network-interface traffic. Combine logs and
-            alerts to investigate, contain exposure and restore service.
-          </p>
-        </article>
-      </div>
-
-      <details className="network-sources">
-        <summary>
-          Research sources
-          <ChevronDown size={17} aria-hidden="true" />
-        </summary>
-        <ul>
-          {networkSecuritySources.map((source) => (
-            <li key={source.href}>
-              <a href={source.href} target="_blank" rel="noreferrer">
-                {source.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </details>
     </section>
   );
 }

@@ -32,6 +32,10 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+main > section {
+  width: 100%;
+}
+
 a {
   color: inherit;
   transition:
@@ -1698,6 +1702,10 @@ button:focus-visible {
 }
 
 .planned-section {
+  width: 100%;
+}
+
+.planned-section > .section-shell {
   padding-block: 1.25rem;
 }
 
