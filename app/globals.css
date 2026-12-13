@@ -2,18 +2,18 @@
 
 :root {
   color-scheme: dark;
-  --background: #0b1d33;
-  --background-rgb: 11 29 51;
-  --section-background: #102a46;
-  --surface: #142f4d;
-  --surface-raised: #1b3b5c;
-  --foreground: #f4f7fb;
-  --muted: #b8c7d8;
-  --accent: #f5aa1c;
-  --accent-hover: #ffc247;
-  --accent-rgb: 245 170 28;
-  --line: #35516d;
-  --line-rgb: 53 81 109;
+  --background: #10051f;
+  --background-rgb: 16 5 31;
+  --section-background: #180b2a;
+  --surface: #24103c;
+  --surface-raised: #30184a;
+  --foreground: #f8f5ff;
+  --muted: #c8bdd8;
+  --accent: #17dde6;
+  --accent-hover: #65f5f5;
+  --accent-rgb: 23 221 230;
+  --line: #49315f;
+  --line-rgb: 73 49 95;
 }
 
 * {
