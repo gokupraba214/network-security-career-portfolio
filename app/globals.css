@@ -50,6 +50,54 @@ button:focus-visible {
   outline-offset: 4px;
 }
 
+details > summary {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.55rem 0.15rem;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.4;
+  list-style: none;
+  transition: color 160ms ease;
+}
+
+details > summary:hover,
+details > summary:hover svg {
+  color: var(--accent-hover);
+}
+
+details > summary svg {
+  flex: 0 0 auto;
+  color: var(--accent);
+  transition:
+    color 160ms ease,
+    transform 180ms ease;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] > summary svg {
+  transform: rotate(180deg);
+}
+
+details a:hover {
+  color: var(--accent-hover);
+}
+
+.career-details,
+.network-sources,
+.competency-details,
+.development-goal-details {
+  background: transparent;
+}
+
 .skip-link {
   position: fixed;
   top: 0.75rem;
@@ -809,21 +857,6 @@ button:focus-visible {
   padding: 1.1rem 1.25rem;
 }
 
-.apa-reference-details summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  color: var(--foreground);
-  cursor: pointer;
-  font-weight: 700;
-  list-style: none;
-}
-
-.apa-reference-details summary::-webkit-details-marker {
-  display: none;
-}
-
 .apa-reference-details summary::after {
   color: var(--accent);
   content: "+";
@@ -999,38 +1032,6 @@ button:focus-visible {
 .career-details {
   margin-top: 0.85rem;
   border-top: 1px solid var(--line);
-  background: var(--surface-raised);
-}
-
-.career-details summary,
-.network-sources summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  cursor: pointer;
-  color: var(--accent);
-  font-size: 0.84rem;
-  font-weight: 700;
-  list-style: none;
-}
-
-.career-details summary {
-  padding-block: 0.8rem 0.2rem;
-}
-
-.career-details summary svg,
-.network-sources summary svg {
-  transition: transform 180ms ease;
-}
-
-.career-details summary::-webkit-details-marker,
-.network-sources summary::-webkit-details-marker {
-  display: none;
-}
-
-.career-details[open] summary svg {
-  transform: rotate(180deg);
 }
 
 .career-detail-grid {
@@ -1257,16 +1258,7 @@ button:focus-visible {
 .network-sources {
   margin-top: 1.25rem;
   border-top: 1px solid var(--line);
-  background: var(--surface-raised);
   padding-top: 0.8rem;
-}
-
-.network-sources summary {
-  justify-content: space-between;
-}
-
-.network-sources[open] summary svg {
-  transform: rotate(180deg);
 }
 
 .network-sources ul {
@@ -1411,17 +1403,14 @@ button:focus-visible {
   gap: 0.9rem;
 }
 
-.skill-details > summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  cursor: pointer;
-  list-style: none;
+.skill-details > summary .skill-card-heading h3 {
+  color: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
 }
 
-.skill-details > summary::-webkit-details-marker {
-  display: none;
+.skill-details > summary:hover .skill-summary-meta {
+  color: var(--accent-hover);
 }
 
 .skill-summary-meta {
@@ -1432,14 +1421,6 @@ button:focus-visible {
   color: var(--accent);
   font-size: 0.72rem;
   font-weight: 600;
-}
-
-.skill-summary-meta svg {
-  transition: transform 180ms ease;
-}
-
-.skill-details[open] .skill-summary-meta svg {
-  transform: rotate(180deg);
 }
 
 .proficiency-legend {
@@ -1653,33 +1634,7 @@ button:focus-visible {
 .competency-details {
   margin-top: 0.65rem;
   border-top: 1px solid var(--line);
-  background: var(--surface-raised);
   padding-top: 0.6rem;
-}
-
-.competency-details summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  color: var(--accent);
-  cursor: pointer;
-  font-size: 0.74rem;
-  font-weight: 600;
-  list-style: none;
-}
-
-.competency-details summary::-webkit-details-marker {
-  display: none;
-}
-
-.competency-details summary svg {
-  flex: 0 0 auto;
-  transition: transform 180ms ease;
-}
-
-.competency-details[open] summary svg {
-  transform: rotate(180deg);
 }
 
 .competency-details > div {
@@ -1881,34 +1836,7 @@ button:focus-visible {
 .development-goal-details {
   margin: 0.7rem 0 0;
   border-top: 1px solid var(--line);
-  background: var(--surface-raised);
   padding-top: 0.6rem;
-}
-
-.development-goal-details summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.55rem;
-  color: var(--muted);
-  cursor: pointer;
-  font-size: 0.72rem;
-  font-weight: 600;
-  list-style: none;
-}
-
-.development-goal-details summary::-webkit-details-marker {
-  display: none;
-}
-
-.development-goal-details summary svg {
-  flex: 0 0 auto;
-  color: var(--accent);
-  transition: transform 180ms ease;
-}
-
-.development-goal-details[open] summary svg {
-  transform: rotate(180deg);
 }
 
 .development-goal-info {
